@@ -1,0 +1,3105 @@
+{
+  "format": 1,
+  "theme": "theme-florist",
+  "store": {
+    "name": "Honeywort",
+    "tagline": "Seasonal flowers, gathered and delivered in the Hudson Valley",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "hello@honeywort.example",
+    "phone": "(518) 555-0142",
+    "address": {
+      "address1": "31 Larkin Lane",
+      "city": "Hudson",
+      "state": "NY",
+      "zip": "12534",
+      "country": "US"
+    },
+    "ship_to": [
+      "US"
+    ],
+    "voice": "Warm, joyful and specific, like a florist friend who knows every stem by name. Short sentences, real flower names, a little gentle wit, no exclamation marks in a row, no hype. Talks about the people the flowers are for, not about itself. Practical where it matters: delivery days, care, what is in season.",
+    "policies": {
+      "refund": "Flowers are alive, and we want every bunch to arrive at its best.\n\nIf your flowers arrive damaged, or fade within three days of delivery when cared for as our care card describes, send a photo to hello@honeywort.example within 48 hours of delivery. We will replace them or refund the flowers, whichever you prefer.\n\nVases, candles, chocolates and cards can be returned unused within 30 days for a refund of the item price. Subscriptions can be paused or cancelled from your account before the next billing date; deliveries already prepared cannot be refunded.\n\nBecause each bouquet is made by hand from what is freshest that day, we may substitute a stem of equal or greater value in the same colour and style. That is not a reason for a refund, but if a substitution ever disappoints you, tell us and we will make it right.",
+      "shipping": "Local delivery. We hand-deliver across Hudson, Catskill, Germantown, Claverack and Ghent, Monday to Saturday. Order by 2:00 PM for delivery the same day; orders after 2:00 PM go out the next delivery day. We do not deliver on Sundays or on the holidays listed on our delivery page. Delivery is $12, and free on orders over $85.\n\nPick up. Collect from the studio at 31 Larkin Lane, Hudson, Tuesday to Saturday, 9:00 AM to 5:00 PM. Orders placed by 2:00 PM are ready from 4:00 PM the same day.\n\nShipping. Dried flowers, candles, vases and cards ship anywhere in the United States by ground mail in 3 to 6 business days, $9 flat. Fresh flowers and plants are delivered locally only.\n\nChoose the delivery day on the product page. Add delivery instructions, such as a gate code or a safe place to leave them, in your cart note.",
+      "privacy": "We collect what we need to take and deliver your order: your name, email, phone, billing details, and the recipient's name and address. Card messages are read only by the florist who writes the card.\n\nPayments are processed by our payment provider; we never see or store full card numbers.\n\nWe send emails about your order. We send our seasonal notes only if you sign up, and every email has an unsubscribe link.\n\nWe do not sell or rent your information. We share it only with the services that run our shop and deliveries. To see, correct or delete what we hold about you, write to hello@honeywort.example.",
+      "terms": "These terms cover orders from Honeywort, a flower studio at 31 Larkin Lane, Hudson, NY 12534.\n\nPrices are in US dollars and include the flowers and the card; delivery and taxes are shown at checkout. Photos show a Classic size; Deluxe and Luxe add more stems in the same style.\n\nWe make every bouquet by hand on the day, so stems and colours may vary with the season. We will always keep the look and value you chose.\n\nIf no one is home, we leave flowers in a safe, shaded spot or with a neighbour, and send you a note. If we cannot deliver safely, we will contact you to arrange another day.\n\nSubscriptions renew at the interval you choose until you pause or cancel them in your account."
+    }
+  },
+  "art_direction": "Bright, joyful florist photography in a real-photo style. Soft natural daylight from a large window, gentle soft shadows, no harsh highlights. Palette: warm petal-white and pale blush backgrounds, deep stem-green foliage, peony pink and raspberry accents, small touches of buttercup yellow and fresh leaf green, matching a petal-white storefront with peony-pink accents. Product shots on seamless warm off-white paper; lifestyle shots on pale oak, washed linen, kraft paper and matte stoneware. 50mm to 85mm lens look, shallow depth of field, eye level or slightly above, uncluttered compositions with room to breathe. Flowers look fresh, abundant, seasonal and hand-tied, never stiff, dyed or plastic. Avoid: any text, letters, numbers, logos, labels, price tags or watermarks; cards, ribbons or packaging with writing; recognisable faces (hands only when people appear); brand names; heavy filters, neon colours, dark moody scenes, glitter and plastic cellophane.",
+  "attributes": [
+    {
+      "id": "stems",
+      "name": "Stems",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "colours",
+      "name": "Colours",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Blush",
+        "Ivory",
+        "White",
+        "Pink",
+        "Red",
+        "Burgundy",
+        "Coral",
+        "Peach",
+        "Yellow",
+        "Lilac",
+        "Purple",
+        "Blue",
+        "Green",
+        "Cream",
+        "Gold"
+      ]
+    },
+    {
+      "id": "height",
+      "name": "Height",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "vase_life",
+      "name": "Vase life",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "care",
+      "name": "Care",
+      "type": "textarea",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "birthday",
+      "name": "Birthday",
+      "description": "Bright, generous bunches for the people who deserve a fuss.",
+      "parent": null,
+      "image": {
+        "prompt": "A cheerful coral, peach and buttercup-yellow bouquet in a clear glass vase beside a small frosted cake and two gifts wrapped in plain blush paper with untied ribbon, on a pale oak table in bright morning light, the flowers left of centre, wide landscape composition.",
+        "alt": "A coral, peach and buttercup bouquet beside a frosted cake and two gifts wrapped in blush paper",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "anniversary",
+      "name": "Anniversary",
+      "description": "Roses, peonies and the flowers that say you would do it all again.",
+      "parent": null,
+      "image": {
+        "prompt": "A romantic hand-tied bouquet of blush peonies and red garden roses lying on a washed linen tablecloth next to two empty champagne coupes and a single lit taper candle, soft window light, wide landscape composition.",
+        "alt": "Blush peonies and red garden roses on a linen tablecloth, with two champagne coupes and a lit candle",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "love-romance",
+      "name": "Love & romance",
+      "description": "For first dates, long marriages and everything in between.",
+      "parent": null,
+      "image": {
+        "prompt": "A lush arrangement of deep red and raspberry roses with dark foliage in a low stoneware bowl, a few loose petals on pale blush paper around it, soft side light, wide landscape composition with negative space on the right.",
+        "alt": "Deep red and raspberry roses in a low stoneware bowl, a few loose petals around it",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "thank-you",
+      "name": "Thank you",
+      "description": "Sunny, easy-to-love flowers that say what a note cannot.",
+      "parent": null,
+      "image": {
+        "prompt": "A sunny hand-tied posy of yellow spray roses, chamomile and white sweet william wrapped in plain kraft paper, resting on a doorstep step beside a potted rosemary, warm daylight, wide landscape composition.",
+        "alt": "A sunny posy of yellow spray roses, chamomile and white sweet william in kraft paper on a doorstep",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "sympathy",
+      "name": "Sympathy",
+      "description": "Calm whites and soft greens to send comfort quietly.",
+      "parent": null,
+      "image": {
+        "prompt": "A serene arrangement of white roses, white lisianthus and olive branches in a simple ceramic vase on a pale stone windowsill, soft diffused daylight, calm and respectful mood, muted greens and whites, wide landscape composition.",
+        "alt": "White roses, lisianthus and olive branches in a simple ceramic vase on a stone windowsill",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "new-baby",
+      "name": "New baby",
+      "description": "Gentle pastels for brand-new people and their tired, happy parents.",
+      "parent": null,
+      "image": {
+        "prompt": "A soft pastel bouquet of pale pink tulips, white ranunculus and sweet peas in a small glass jar beside a folded cream knitted baby blanket on a white linen bed cover, airy morning light, wide landscape composition.",
+        "alt": "Pale pink tulips, white ranunculus and sweet peas in a little glass jar beside a knitted baby blanket",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "for-her",
+      "name": "For her",
+      "description": "Romantic, blush and abundant, chosen with her in mind.",
+      "parent": null,
+      "image": {
+        "prompt": "A blush and ivory garden bouquet in a ribbed glass vase on a dressing table beside a linen robe draped over a chair, soft morning light, feminine and fresh, wide landscape composition.",
+        "alt": "A blush and ivory garden bouquet in a ribbed glass vase on a dressing table",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "for-him",
+      "name": "For him",
+      "description": "Architectural greens, olive trees and bold, easy-care plants.",
+      "parent": null,
+      "image": {
+        "prompt": "A small potted olive tree and a loose bunch of eucalyptus and scabiosa in a stoneware jug on a wooden desk with a leather-bound notebook without writing, cool daylight, calm green palette, wide landscape composition.",
+        "alt": "A little potted olive tree and a jug of eucalyptus and scabiosa on a wooden desk",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "for-mum",
+      "name": "For mum",
+      "description": "Her favourite flowers, the ones she grew in the garden.",
+      "parent": null,
+      "image": {
+        "prompt": "A generous bouquet of lilac, sweet peas and pink stocks in a vintage white jug on a farmhouse kitchen table with a teapot and two cups, warm afternoon light, wide landscape composition.",
+        "alt": "Lilac, sweet peas and pink stocks in a white jug on a kitchen table set for tea",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "for-a-friend",
+      "name": "For a friend",
+      "description": "Just-because flowers, cheerful and a little unexpected.",
+      "parent": null,
+      "image": {
+        "prompt": "A playful bunch of coral ranunculus and mixed tulips wrapped in kraft paper lying on a cafe table beside two coffee cups, bright daylight, wide landscape composition.",
+        "alt": "Coral ranunculus and tulips wrapped in kraft paper on a café table, next to two coffees",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "bouquets",
+      "name": "Bouquets",
+      "description": "Hand-tied bouquets made the day they are delivered.",
+      "parent": null,
+      "image": {
+        "prompt": "A row of three different hand-tied bouquets wrapped in plain kraft paper standing in galvanised florist buckets on a pale oak workbench, blush, coral and white blooms, bright studio daylight, wide landscape composition.",
+        "alt": "Three hand-tied bouquets in kraft paper, standing in buckets on the studio workbench",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "plants",
+      "name": "Plants",
+      "description": "Easy, long-lasting plants in handmade pots.",
+      "parent": null,
+      "image": {
+        "prompt": "A white phalaenopsis orchid, a peace lily and a trailing pothos in matte ceramic pots on a pale wooden shelf against a petal-white wall, soft daylight, wide landscape composition.",
+        "alt": "A white orchid, a peace lily and a trailing pothos in ceramic pots on a pale wooden shelf",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "dried-flowers",
+      "name": "Dried flowers",
+      "description": "Everlasting bunches that keep their colour for a year or more.",
+      "parent": null,
+      "image": {
+        "prompt": "A dried flower bouquet of pampas grass, bunny tails, cream strawflowers and golden wheat in a tall stoneware vase on a linen-covered sideboard, warm low sunlight, wide landscape composition.",
+        "alt": "Pampas, bunny tails, cream strawflowers and golden wheat in a tall stoneware vase",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "gifts",
+      "name": "Gifts & add-ons",
+      "description": "Vases, chocolates, candles and gift boxes to go with your flowers.",
+      "parent": null,
+      "image": {
+        "prompt": "A neat flat lay of a clear glass bud vase, a small box of dark chocolate truffles without branding, a beeswax candle in an amber jar without a label and a blank botanical greeting card on pale blush paper, soft overhead daylight, wide landscape composition.",
+        "alt": "A glass bud vase, chocolate truffles, a beeswax candle and a botanical card, laid out together",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "winter-whites",
+      "name": "Winter whites",
+      "description": "Amaryllis, white roses and fresh pine for the quietest months.",
+      "parent": null,
+      "image": {
+        "prompt": "A tall winter arrangement of white amaryllis, white roses, cotton stems and fresh pine in a large clear vase on a pale oak table by a frosty window, soft cool daylight with warm highlights, wide landscape composition.",
+        "alt": "White amaryllis, white roses, cotton stems and fresh pine in a tall vase by a frosty window",
+        "size": "1536x1024"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "garden-party",
+      "name": "Garden Party Bouquet",
+      "description_html": "<p>A loose, just-picked bouquet of blush garden roses, peach ranunculus and sweet peas, with silver-dollar eucalyptus for movement. It looks like it came straight from the cutting garden, because most of it did.</p><p>Our bestseller for birthdays, thank-yous and Tuesdays that need lifting.</p><h3>Sizes</h3><ul><li><strong>Classic:</strong> about 15 stems</li><li><strong>Deluxe:</strong> about 22 stems</li><li><strong>Luxe:</strong> about 30 stems, wide and generous</li></ul>",
+      "price": 68,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "birthday",
+        "thank-you",
+        "for-her",
+        "for-mum"
+      ],
+      "tags": [
+        "same-day",
+        "bestseller"
+      ],
+      "attributes": {
+        "stems": "Garden roses, ranunculus, sweet peas, silver-dollar eucalyptus",
+        "colours": [
+          "Blush",
+          "Peach",
+          "Lilac"
+        ],
+        "height": "45 cm (Classic)",
+        "vase_life": "5 to 7 days",
+        "care": "Recut the stems at an angle and change the water every two days. Keep away from ripening fruit and radiators."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 45,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "grand-gesture"
+      ],
+      "cross_sells": [
+        {
+          "product": "glass-bud-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A loose, garden-gathered bouquet of blush garden roses, peach ranunculus, lilac sweet peas and silver-dollar eucalyptus. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Garden Party Bouquet of blush roses, peach ranunculus and sweet peas",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "The same blush and peach garden bouquet unwrapped in a clear glass vase on a pale oak kitchen table, morning window light, a linen napkin beside it, square crop.",
+          "alt": "Garden Party Bouquet in a glass vase on a kitchen table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "peony-cloud",
+      "name": "Peony Cloud",
+      "description_html": "<p>An armful of Sarah Bernhardt peonies with a few blush garden roses tucked in. They arrive in tight buds and open over three or four days into great soft clouds of petals.</p><p>Peony season is short. This is your sign.</p>",
+      "price": 96,
+      "sale_price": 82,
+      "categories": [
+        "bouquets",
+        "anniversary",
+        "love-romance",
+        "for-her"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "stems": "Sarah Bernhardt peonies, garden roses",
+        "colours": [
+          "Pink",
+          "Blush"
+        ],
+        "height": "50 cm (Classic)",
+        "vase_life": "4 to 6 days",
+        "care": "Peonies drink a lot: top up the water daily. Buds open faster in a warm room."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 25,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 55,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "grand-gesture"
+      ],
+      "cross_sells": [
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A generous bouquet of soft pink Sarah Bernhardt peonies, some half open and some in bud, with a few blush garden roses. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Peony Cloud bouquet of soft pink peonies",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "meadow-posy",
+      "name": "Meadow Posy",
+      "description_html": "<p>A small, sunny posy of chamomile, cornflowers, sweet william and soft grasses, the kind you would pick on a walk if you were allowed to.</p><p>Just right for a desk, a bedside or a thank-you that does not need a speech.</p>",
+      "price": 42,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "thank-you",
+        "for-a-friend"
+      ],
+      "tags": [
+        "same-day"
+      ],
+      "attributes": {
+        "stems": "Chamomile, cornflowers, sweet william, meadow grasses",
+        "colours": [
+          "White",
+          "Blue",
+          "Pink"
+        ],
+        "height": "30 cm (Classic)",
+        "vase_life": "5 to 6 days",
+        "care": "Use a small vase so the stems stand upright. Refresh the water every two days."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 15,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 30,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "garden-party"
+      ],
+      "cross_sells": [
+        {
+          "product": "glass-bud-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A small round posy of white chamomile, blue cornflowers, pink sweet william and soft meadow grasses. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Meadow Posy of chamomile, cornflowers and sweet william",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "sunlit-kitchen",
+      "name": "Sunlit Kitchen",
+      "description_html": "<p>Sunflowers, yellow spray roses, solidago and chamomile: a bouquet that makes any room feel like a south-facing kitchen at ten in the morning.</p>",
+      "price": 58,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "birthday",
+        "thank-you",
+        "for-a-friend",
+        "for-him"
+      ],
+      "tags": [
+        "same-day",
+        "bestseller"
+      ],
+      "attributes": {
+        "stems": "Sunflowers, spray roses, solidago, chamomile",
+        "colours": [
+          "Yellow",
+          "White"
+        ],
+        "height": "50 cm (Classic)",
+        "vase_life": "6 to 8 days",
+        "care": "Sunflowers are thirsty: keep the vase full. Remove leaves below the waterline."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 45,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "garden-party"
+      ],
+      "cross_sells": [
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A bright bouquet of sunflowers, yellow spray roses, golden solidago and white chamomile. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Sunlit Kitchen bouquet of sunflowers and yellow roses",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ruby-romance",
+      "name": "Ruby Romance",
+      "description_html": "<p>Deep red garden roses, ruby anemones with their dark eyes, burgundy scabiosa and dark foliage. Romantic without the cliche.</p>",
+      "price": 89,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "love-romance",
+        "anniversary",
+        "for-her"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "stems": "Garden roses, anemones, scabiosa, ninebark foliage",
+        "colours": [
+          "Red",
+          "Burgundy"
+        ],
+        "height": "50 cm (Classic)",
+        "vase_life": "5 to 7 days",
+        "care": "Recut the stems on arrival and every two days. Anemones keep growing in the vase, so trim them to keep the shape."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 25,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 55,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "grand-gesture"
+      ],
+      "cross_sells": [
+        {
+          "product": "fig-cedar-candle",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A romantic bouquet of deep red garden roses, ruby red anemones with dark centres, burgundy scabiosa and dark green foliage. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Ruby Romance bouquet of red roses and anemones",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "quiet-grace",
+      "name": "Quiet Grace",
+      "description_html": "<p>White roses, lisianthus and scented stocks with soft olive branches. A calm, gentle arrangement for sending sympathy or remembering someone.</p><p>We can deliver to a home, a hospital or a funeral home; add the details in your cart note.</p>",
+      "price": 78,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "sympathy",
+        "winter-whites"
+      ],
+      "tags": [
+        "same-day"
+      ],
+      "attributes": {
+        "stems": "Roses, lisianthus, stocks, olive branches",
+        "colours": [
+          "White",
+          "Green"
+        ],
+        "height": "50 cm (Classic)",
+        "vase_life": "6 to 8 days",
+        "care": "Keep in a cool spot out of direct sun. Change the water every two days."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 45,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "grand-gesture"
+      ],
+      "cross_sells": [
+        {
+          "product": "fig-cedar-candle",
+          "discount_percent": null
+        },
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A serene bouquet of white roses, white lisianthus, white stocks and silvery olive branches. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Quiet Grace bouquet of white roses and olive branches",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "lilac-hour",
+      "name": "Lilac Hour",
+      "description_html": "<p>Scented lilac, sweet peas, lavender stocks and feathery astilbe in every shade of dusk.</p>",
+      "price": 64,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "birthday",
+        "for-mum"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "stems": "Lilac, sweet peas, stocks, astilbe",
+        "colours": [
+          "Lilac",
+          "Purple",
+          "White"
+        ],
+        "height": "45 cm (Classic)",
+        "vase_life": "4 to 6 days",
+        "care": "Lilac loves deep, cool water. Split the woody stems a little before they go in."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 45,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "garden-party"
+      ],
+      "cross_sells": [
+        {
+          "product": "glass-bud-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "fig-cedar-candle",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A soft bouquet of purple and white lilac, lilac sweet peas, lavender stocks and pale pink astilbe. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Lilac Hour bouquet of lilac and sweet peas",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "coral-crush",
+      "name": "Coral Crush",
+      "description_html": "<p>Coral ranunculus, peach spray roses and tulips in a happy, slightly unruly bunch. Very hard to be in a bad mood near it.</p>",
+      "price": 62,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "birthday",
+        "for-a-friend"
+      ],
+      "tags": [],
+      "attributes": {
+        "stems": "Ranunculus, spray roses, tulips",
+        "colours": [
+          "Coral",
+          "Peach",
+          "Pink"
+        ],
+        "height": "40 cm (Classic)",
+        "vase_life": "5 to 7 days",
+        "care": "Tulips bend towards the light; turn the vase each day to keep them straight."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 45,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "peony-cloud"
+      ],
+      "cross_sells": [
+        {
+          "product": "glass-bud-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A cheerful bouquet of coral ranunculus, peach spray roses and orange and pink tulips. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Coral Crush bouquet of coral ranunculus and tulips",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "hedgerow",
+      "name": "Hedgerow",
+      "description_html": "<p>Blue scabiosa, veronica, rosemary and wild grasses: an easygoing, green-leaning bunch for people who are not sure they like flowers.</p>",
+      "price": 56,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "thank-you",
+        "for-him"
+      ],
+      "tags": [],
+      "attributes": {
+        "stems": "Scabiosa, veronica, rosemary, wild grasses",
+        "colours": [
+          "Blue",
+          "Green",
+          "Purple"
+        ],
+        "height": "45 cm (Classic)",
+        "vase_life": "6 to 8 days",
+        "care": "Strip any leaves below the water line. The rosemary will scent the room for days."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 45,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "sunlit-kitchen"
+      ],
+      "cross_sells": [
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "fig-cedar-candle",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A loose green-leaning bouquet of blue scabiosa, purple veronica, flowering rosemary and wild grasses. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Hedgerow bouquet of scabiosa, veronica and grasses",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "tulip-tumble",
+      "name": "Tulip Tumble",
+      "description_html": "<p>Twenty French tulips in mixed soft colours, left to bend and tumble the way tulips like to.</p>",
+      "price": 48,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "birthday",
+        "new-baby",
+        "for-a-friend"
+      ],
+      "tags": [
+        "new",
+        "same-day"
+      ],
+      "attributes": {
+        "stems": "French tulips",
+        "colours": [
+          "Pink",
+          "Cream",
+          "Yellow"
+        ],
+        "height": "50 cm (Classic)",
+        "vase_life": "5 to 7 days",
+        "care": "Tulips keep growing after cutting. Use cold water and a tall vase."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 15,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 35,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "coral-crush"
+      ],
+      "cross_sells": [
+        {
+          "product": "glass-bud-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A bunch of twenty French tulips in soft pink, cream and butter yellow, long stems gently curving. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Tulip Tumble bunch of mixed French tulips",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "winter-whites",
+      "name": "Winter Whites",
+      "description_html": "<p>White amaryllis, white roses, cotton stems, waxflower and fresh pine: quiet, glowing and full of winter scent.</p><p>Available from November through February.</p>",
+      "price": 88,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "winter-whites",
+        "sympathy"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "stems": "Amaryllis, roses, cotton, waxflower, pine",
+        "colours": [
+          "White",
+          "Green"
+        ],
+        "height": "60 cm (Classic)",
+        "vase_life": "7 to 10 days",
+        "care": "Amaryllis stems are hollow and heavy; use a tall, weighted vase and keep the water topped up."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 25,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 50,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "grand-gesture"
+      ],
+      "cross_sells": [
+        {
+          "product": "fig-cedar-candle",
+          "discount_percent": null
+        },
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A tall winter bouquet of white amaryllis, white roses, fluffy cotton stems, white waxflower and fresh pine sprigs. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Winter Whites bouquet of amaryllis, roses and pine",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "lily-tribute",
+      "name": "Lily Tribute",
+      "description_html": "<p>Scented white oriental lilies with white roses and glossy salal, arranged low and wide for a service or a quiet thought at home.</p><p>Made to order for funerals and memorials. Back soon.</p>",
+      "price": 92,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "sympathy"
+      ],
+      "tags": [],
+      "attributes": {
+        "stems": "Oriental lilies, roses, salal",
+        "colours": [
+          "White",
+          "Green"
+        ],
+        "height": "35 cm",
+        "vase_life": "7 to 10 days",
+        "care": "Remove the pollen from opening lilies to protect clothes and petals. Lilies are toxic to cats."
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Classic",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Deluxe",
+              "price": 30,
+              "color": null
+            },
+            {
+              "name": "Luxe",
+              "price": 60,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A low, wide arrangement of white oriental lilies, white roses and glossy salal leaves in a simple white ceramic trough, on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "Lily Tribute arrangement of white lilies and roses",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "grand-gesture",
+      "name": "The Grand Gesture",
+      "description_html": "<p>Our most generous bouquet: forty-odd stems of whatever is most beautiful that week, arranged wide and wild by our head florist. For proposals, big anniversaries and serious apologies.</p>",
+      "price": 185,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "love-romance",
+        "anniversary",
+        "for-her"
+      ],
+      "tags": [],
+      "attributes": {
+        "stems": "Florist's choice of about 45 stems",
+        "colours": [
+          "Blush",
+          "White",
+          "Blue"
+        ],
+        "height": "65 cm",
+        "vase_life": "5 to 8 days",
+        "care": "Use your largest vase, or ask us to add one. Recut and refresh every two days."
+      },
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A huge, lavish hand-tied bouquet of blush and white peonies, garden roses, delphinium, sweet peas and trailing jasmine, wrapped in plain kraft paper with a wide silk ribbon, standing on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "The Grand Gesture, a large lavish bouquet",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "white-orchid",
+      "name": "White Orchid in Ceramic",
+      "description_html": "<p>A double-stemmed white phalaenopsis in a glazed ceramic pot. Elegant, forgiving and in flower for months.</p>",
+      "price": 72,
+      "sale_price": null,
+      "categories": [
+        "plants",
+        "sympathy",
+        "thank-you",
+        "for-mum",
+        "winter-whites"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "colours": [
+          "White"
+        ],
+        "height": "55 cm",
+        "care": "Water once a week with three ice cubes. Bright, indirect light; no direct sun."
+      },
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 6,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        },
+        {
+          "product": "sea-salt-truffles",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A double-stemmed white phalaenopsis orchid in a glossy ivory ceramic pot on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "White orchid in an ivory ceramic pot",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "peace-lily",
+      "name": "Peace Lily",
+      "description_html": "<p>Glossy leaves and white sails of flowers; it tells you when it is thirsty by drooping, then springs back within an hour of a drink.</p>",
+      "price": 54,
+      "sale_price": null,
+      "categories": [
+        "plants",
+        "sympathy",
+        "new-baby"
+      ],
+      "tags": [
+        "same-day"
+      ],
+      "attributes": {
+        "colours": [
+          "White",
+          "Green"
+        ],
+        "height": "50 cm",
+        "care": "Water when the leaves begin to droop. Happy in low light. Toxic to pets."
+      },
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A lush peace lily plant with glossy dark green leaves and several white spathe flowers in a matte stone-grey pot on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "Peace lily in a stone-grey pot",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "trailing-pothos",
+      "name": "Trailing Pothos in Hanging Pot",
+      "description_html": "<p>Marbled golden pothos spilling from a hand-thrown hanging pot with a jute cord. Nearly impossible to kill, which is half its charm.</p>",
+      "price": 46,
+      "sale_price": null,
+      "categories": [
+        "plants",
+        "for-him",
+        "for-a-friend"
+      ],
+      "tags": [],
+      "attributes": {
+        "colours": [
+          "Green"
+        ],
+        "height": "Trails to about 60 cm",
+        "care": "Water every week or two when the top of the soil is dry. Any light except harsh sun."
+      },
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A marbled golden pothos plant with long trailing vines in a hand-thrown speckled ceramic hanging pot with a jute cord, against a seamless warm off-white backdrop, square crop.",
+          "alt": "Trailing pothos in a hanging pot",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "olive-tree",
+      "name": "Little Olive Tree",
+      "description_html": "<p>A young olive tree with silvery leaves in a terracotta pot. Mediterranean calm for a sunny windowsill.</p><p>Our next batch arrives from the nursery soon; pre-order now and we will deliver it the week it lands.</p>",
+      "price": 88,
+      "sale_price": null,
+      "categories": [
+        "plants",
+        "for-him",
+        "thank-you"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "colours": [
+          "Green"
+        ],
+        "height": "80 cm",
+        "care": "The sunniest spot you have. Water deeply, then let the soil dry out."
+      },
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A young olive tree with silvery green leaves in a weathered terracotta pot on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "Little olive tree in a terracotta pot",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "golden-hour-dried",
+      "name": "Golden Hour Dried Bouquet",
+      "description_html": "<p>Pampas, bunny tails, strawflowers and golden wheat, dried in our barn. It keeps its colour for a year or more and never needs water.</p><p>Ships anywhere in the US.</p>",
+      "price": 64,
+      "sale_price": null,
+      "categories": [
+        "dried-flowers",
+        "birthday",
+        "for-a-friend"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "stems": "Pampas, bunny tails, strawflowers, wheat",
+        "colours": [
+          "Cream",
+          "Gold"
+        ],
+        "height": "55 cm",
+        "vase_life": "A year or more",
+        "care": "Keep dry and out of direct sun. Dust with a hairdryer on the cool setting."
+      },
+      "options": [
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Gift wrap",
+              "price": 5,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        },
+        {
+          "product": "fig-cedar-candle",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A dried flower bouquet of fluffy cream pampas grass, bunny tail grass, cream and rust strawflowers and golden wheat, tied with natural twine, standing on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "Golden Hour dried bouquet of pampas and wheat",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "lavender-bundle",
+      "name": "Dried Lavender Bundle",
+      "description_html": "<p>A fat bundle of dried English lavender from a farm up the road. For a jar, a drawer or the bottom of a pillowcase.</p>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "dried-flowers",
+        "thank-you",
+        "for-mum"
+      ],
+      "tags": [],
+      "attributes": {
+        "stems": "English lavender",
+        "colours": [
+          "Purple"
+        ],
+        "height": "40 cm",
+        "vase_life": "A year or more",
+        "care": "Keep dry. Squeeze gently to wake the scent."
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 30,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A thick bundle of dried English lavender tied with natural twine lying on pale blush linen, on a seamless warm off-white backdrop, centred, square crop.",
+          "alt": "Bundle of dried English lavender",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "glass-bud-vase",
+      "name": "Glass Bud Vase",
+      "description_html": "<p>Hand-blown clear glass, 18 cm tall: just right for a posy or a few long stems.</p>",
+      "price": 18,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A single hand-blown clear glass bud vase, slightly irregular, empty, on a seamless warm off-white backdrop with a soft shadow, centred, square crop.",
+          "alt": "Clear hand-blown glass bud vase",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ribbed-vase",
+      "name": "Ribbed Glass Vase",
+      "description_html": "<p>A tall, heavy ribbed vase that holds a Deluxe bouquet upright without fuss. 26 cm.</p>",
+      "price": 34,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 15,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A tall heavy ribbed clear glass vase, empty, on a seamless warm off-white backdrop with soft shadow, centred, square crop.",
+          "alt": "Tall ribbed glass vase",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "sea-salt-truffles",
+      "name": "Sea Salt Truffles",
+      "description_html": "<p>Twelve dark chocolate truffles rolled in cocoa with a pinch of sea salt, made by a chocolatier two streets away.</p>",
+      "price": 16,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 48,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "An open small kraft box of twelve dark chocolate truffles dusted with cocoa powder and a few flakes of sea salt, no branding, on a seamless warm off-white backdrop, square crop.",
+          "alt": "Box of dark chocolate sea salt truffles",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "fig-cedar-candle",
+      "name": "Fig & Cedar Beeswax Candle",
+      "description_html": "<p>Hand-poured beeswax with fig leaf and cedar, in an amber glass jar you will want to keep. About 40 hours.</p>",
+      "price": 28,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 24,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A lit beeswax candle in a plain amber glass jar without any label, on a seamless warm off-white backdrop with a soft warm glow, centred, square crop.",
+          "alt": "Fig and cedar beeswax candle in an amber jar",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "greeting-card",
+      "name": "Botanical Greeting Card",
+      "description_html": "<p>A folded card with a watercolour sweet pea on the front, blank inside for your own words, with a kraft envelope.</p>",
+      "price": 6,
+      "sale_price": null,
+      "categories": [
+        "gifts"
+      ],
+      "tags": [],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 120,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A folded greeting card with a delicate watercolour illustration of pink sweet peas on the front, no text, standing beside a plain kraft envelope on a seamless warm off-white backdrop, square crop.",
+          "alt": "Botanical greeting card with a watercolour sweet pea",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "birthday-gift-box",
+      "name": "Birthday Gift Box",
+      "description_html": "<p>A Meadow Posy, a box of Sea Salt Truffles and our Fig &amp; Cedar candle, packed together in a keepsake box. Everything a birthday needs except the cake.</p>",
+      "price": 79,
+      "sale_price": null,
+      "categories": [
+        "gifts",
+        "birthday",
+        "for-a-friend"
+      ],
+      "tags": [
+        "same-day"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "meadow-posy",
+          "quantity": 1
+        },
+        {
+          "product": "sea-salt-truffles",
+          "quantity": 1
+        },
+        {
+          "product": "fig-cedar-candle",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "greeting-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A gift box flat lay: a small round posy of chamomile and cornflowers, a kraft box of dark chocolate truffles and an amber beeswax candle without a label, nestled in tissue paper inside an open pale blush box, on a seamless warm off-white backdrop, square crop.",
+          "alt": "Birthday Gift Box with a posy, truffles and a candle",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "hello-baby-box",
+      "name": "Hello Baby Box",
+      "description_html": "<p>Soft French tulips, a box of truffles for the new parents and a blank botanical card for your congratulations.</p>",
+      "price": 68,
+      "sale_price": null,
+      "categories": [
+        "gifts",
+        "new-baby"
+      ],
+      "tags": [],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "tulip-tumble",
+          "quantity": 1
+        },
+        {
+          "product": "sea-salt-truffles",
+          "quantity": 1
+        },
+        {
+          "product": "greeting-card",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A gentle gift arrangement of pale pink and cream tulips in a small glass jar beside a kraft box of chocolate truffles and a folded watercolour botanical card without text, on soft white linen, on a seamless warm off-white backdrop, square crop.",
+          "alt": "Hello Baby Box with tulips, truffles and a card",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "florists-choice",
+      "name": "Florist's Choice Subscription",
+      "description_html": "<p>A seasonal bouquet chosen by our head florist from the freshest stems of the week, delivered on your schedule. No two are ever the same.</p><h3>How it works</h3><ul><li>Choose how often: every week, every two weeks or every month.</li><li>Pick the day of your first delivery.</li><li>Pause or cancel any time from your account.</li></ul>",
+      "price": 65,
+      "sale_price": null,
+      "categories": [
+        "bouquets",
+        "for-her",
+        "for-mum"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "stems": "Florist's choice of seasonal stems",
+        "colours": [
+          "Blush",
+          "White",
+          "Peach"
+        ],
+        "height": "45 cm",
+        "vase_life": "5 to 7 days",
+        "care": "Recut the stems and refresh the water every two days. Each delivery comes with a care card for its flowers."
+      },
+      "options": [
+        {
+          "name": "Delivery date",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        },
+        {
+          "name": "Card message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Every week",
+          "interval": "weekly",
+          "interval_count": 1,
+          "price": 52,
+          "trial_days": 0
+        },
+        {
+          "name": "Every two weeks",
+          "interval": "weekly",
+          "interval_count": 2,
+          "price": 55,
+          "trial_days": 0
+        },
+        {
+          "name": "Every month",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 58,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "ribbed-vase",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A seasonal mixed bouquet of blush garden roses, white cosmos, peach dahlias and green foliage. Hand-tied and wrapped in plain kraft paper with a soft ribbon, standing upright on a seamless warm off-white backdrop, centred, square crop, the whole bouquet in frame.",
+          "alt": "Florist's Choice seasonal bouquet",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A fresh seasonal bouquet wrapped in kraft paper resting on a doormat beside a green front door that is slightly ajar, bright morning light, no people, square crop.",
+          "alt": "A subscription bouquet delivered to a front door",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "delivery",
+      "title": "Delivery & pickup",
+      "template": "delivery",
+      "content_html": "<p>We deliver by hand, in our own van, across Hudson, Catskill, Germantown, Claverack and Ghent, Monday to Saturday.</p><h3>Same-day delivery</h3><p>Order by 2:00 PM and your flowers go out the same afternoon. Orders after 2:00 PM go out the next delivery day. Choose the day you would like on the product page.</p><h3>Delivery charges</h3><p>Local delivery is $12, and free on orders over $85. Dried flowers, candles, vases and cards can also ship anywhere in the US for $9.</p><h3>Pick up at the studio</h3><p>Collect from 31 Larkin Lane, Hudson, Tuesday to Saturday, 9:00 AM to 5:00 PM. Orders placed by 2:00 PM are ready from 4:00 PM.</p><h3>Holidays</h3><p>We are closed on Thanksgiving Day, December 25 and 26, and January 1. Around Valentine's Day and Mother's Day we deliver on the Sunday too.</p>"
+    },
+    {
+      "slug": "care",
+      "title": "Flower care",
+      "template": "care",
+      "content_html": "<p>Every Honeywort bouquet arrives in a water-filled pouch with a care card. These few minutes of care, the day it arrives, make the biggest difference.</p><h3>Plants</h3><p>Each plant comes with its own care notes on the product page. Most of ours prefer bright, indirect light and would rather be a little dry than too wet.</p><h3>Dried flowers</h3><p>Keep them dry and out of direct sun, and they will hold their colour for a year or more.</p>"
+    },
+    {
+      "slug": "subscriptions",
+      "title": "Flower subscriptions",
+      "template": "subscriptions",
+      "content_html": "<p>A seasonal bouquet, chosen by our head florist from the best stems of the week, delivered on your schedule. Subscribers save on every delivery and get first pick of peonies in May.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "template": "contact",
+      "content_html": "<p>Questions about an order, a big event or which flowers your grandmother liked? We would love to hear from you. We answer emails within a working day, and the phone rings in the studio Tuesday to Saturday.</p>"
+    },
+    {
+      "slug": "events",
+      "title": "Weddings & events",
+      "template": "events",
+      "content_html": "<p>From a single bouquet for a city hall wedding to a barn full of garlands, we design flowers around the day, the place and the people. We take a small number of weddings each season so every one gets our full attention.</p><p>Tell us your date, your venue and the feeling you want, and we will send a proposal with a price for each piece.</p>"
+    },
+    {
+      "slug": "our-story",
+      "title": "Our story",
+      "template": null,
+      "content_html": "<p>Honeywort started at a folding table at the Saturday market, with six buckets of flowers from our own rows and a borrowed cash box.</p><p>We named the studio after a small blue-purple flower that bees love and almost nobody else grows. That is still the idea: the flowers you will not find at the supermarket, picked at their best and arranged the way they grow.</p><p>Today a team of five florists works from our studio on Larkin Lane, with flowers from our own field and three family farms within forty miles. We still deliver every bouquet ourselves.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "journal",
+    "title": "Journal",
+    "posts": [
+      {
+        "slug": "winter-whites-are-here",
+        "title": "Our winter whites are here",
+        "date": "2026-11-03",
+        "tags": [
+          "seasonal"
+        ],
+        "content_html": "<p>Every November the studio goes quiet and pale: white amaryllis, cotton stems, waxflower and armfuls of fresh pine from the farm next door.</p><p>Our Winter Whites bouquet is back until the end of February. It is the one we send most for sympathy in the colder months, and the one we keep on our own kitchen tables.</p><h3>Making them last</h3><p>Amaryllis stems are hollow and heavy, so give them a tall, weighted vase and keep the water topped up. They will open one bell at a time for well over a week.</p>",
+        "image": {
+          "prompt": "White amaryllis, white roses and fresh pine being arranged on a pale oak florist workbench, a pair of hands gently placing a stem, no face visible, soft cool daylight, wide landscape composition.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "keep-cut-flowers-fresh",
+        "title": "How to keep cut flowers fresh for longer",
+        "date": "2026-10-14",
+        "tags": [
+          "care"
+        ],
+        "content_html": "<p>A bouquet can last twice as long with a few minutes of care. Here is what we do in the studio.</p><h3>Cut, clear, refresh</h3><ul><li>Cut a little from each stem at an angle as soon as they arrive.</li><li>Strip any leaves that would sit below the water.</li><li>Change the water every two days and recut the stems when you do.</li></ul><h3>Mind the neighbours</h3><p>Keep flowers away from radiators, sunny windowsills and the fruit bowl: ripening fruit gives off a gas that makes petals drop.</p>",
+        "image": {
+          "prompt": "Close view of hands trimming flower stems at an angle with florist scissors over a sink, a glass vase of fresh water beside it, blush roses and greenery, bright window light, no face visible, wide landscape composition.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "choosing-sympathy-flowers",
+        "title": "Choosing sympathy flowers with care",
+        "date": "2026-09-22",
+        "tags": [
+          "guides"
+        ],
+        "content_html": "<p>When someone is grieving, flowers say what is hard to put into words. A few gentle guidelines help.</p><h3>Colours and stems</h3><p>Soft whites and greens feel calm and respectful. White roses, lisianthus and stocks are classic; olive branches add quiet green.</p><h3>Where to send them</h3><p>We deliver to homes, hospitals and funeral homes across the valley. Add the service time or the family's name in your cart note, and we will make sure the flowers arrive on time.</p><h3>Plants last longer</h3><p>A peace lily or an orchid keeps blooming for months, a lasting reminder that someone cared.</p>",
+        "image": {
+          "prompt": "A calm sympathy arrangement of white roses, white lisianthus and olive branches beside a softly lit window with sheer linen curtains, muted whites and greens, peaceful mood, wide landscape composition.",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Occasions",
+        "type": "category",
+        "value": "birthday",
+        "items": [
+          {
+            "name": "Birthday",
+            "type": "category",
+            "value": "birthday",
+            "items": []
+          },
+          {
+            "name": "Anniversary",
+            "type": "category",
+            "value": "anniversary",
+            "items": []
+          },
+          {
+            "name": "Love & romance",
+            "type": "category",
+            "value": "love-romance",
+            "items": []
+          },
+          {
+            "name": "Thank you",
+            "type": "category",
+            "value": "thank-you",
+            "items": []
+          },
+          {
+            "name": "Sympathy",
+            "type": "category",
+            "value": "sympathy",
+            "items": []
+          },
+          {
+            "name": "New baby",
+            "type": "category",
+            "value": "new-baby",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Flowers & plants",
+        "type": "category",
+        "value": "bouquets",
+        "items": [
+          {
+            "name": "Bouquets",
+            "type": "category",
+            "value": "bouquets",
+            "items": []
+          },
+          {
+            "name": "Plants",
+            "type": "category",
+            "value": "plants",
+            "items": []
+          },
+          {
+            "name": "Dried flowers",
+            "type": "category",
+            "value": "dried-flowers",
+            "items": []
+          },
+          {
+            "name": "Winter whites",
+            "type": "category",
+            "value": "winter-whites",
+            "items": []
+          },
+          {
+            "name": "Shop all",
+            "type": "url",
+            "value": "/products",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Gifts",
+        "type": "category",
+        "value": "gifts",
+        "items": [
+          {
+            "name": "For her",
+            "type": "category",
+            "value": "for-her",
+            "items": []
+          },
+          {
+            "name": "For him",
+            "type": "category",
+            "value": "for-him",
+            "items": []
+          },
+          {
+            "name": "For mum",
+            "type": "category",
+            "value": "for-mum",
+            "items": []
+          },
+          {
+            "name": "For a friend",
+            "type": "category",
+            "value": "for-a-friend",
+            "items": []
+          },
+          {
+            "name": "Gifts & add-ons",
+            "type": "category",
+            "value": "gifts",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Subscriptions",
+        "type": "page",
+        "value": "subscriptions",
+        "items": []
+      },
+      {
+        "name": "Weddings & events",
+        "type": "page",
+        "value": "events",
+        "items": []
+      },
+      {
+        "name": "Visit us",
+        "type": "page",
+        "value": "contact",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Bouquets",
+            "type": "category",
+            "value": "bouquets",
+            "items": []
+          },
+          {
+            "name": "Plants",
+            "type": "category",
+            "value": "plants",
+            "items": []
+          },
+          {
+            "name": "Gifts & add-ons",
+            "type": "category",
+            "value": "gifts",
+            "items": []
+          },
+          {
+            "name": "Subscriptions",
+            "type": "page",
+            "value": "subscriptions",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "delivery",
+        "items": [
+          {
+            "name": "Delivery & pickup",
+            "type": "page",
+            "value": "delivery",
+            "items": []
+          },
+          {
+            "name": "Flower care",
+            "type": "page",
+            "value": "care",
+            "items": []
+          },
+          {
+            "name": "Contact",
+            "type": "page",
+            "value": "contact",
+            "items": []
+          },
+          {
+            "name": "Refund policy",
+            "type": "url",
+            "value": "/policies/refund",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Studio",
+        "type": "page",
+        "value": "our-story",
+        "items": [
+          {
+            "name": "Our story",
+            "type": "page",
+            "value": "our-story",
+            "items": []
+          },
+          {
+            "name": "Weddings & events",
+            "type": "page",
+            "value": "events",
+            "items": []
+          },
+          {
+            "name": "Journal",
+            "type": "url",
+            "value": "/blogs/journal",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "size": "1536x1024",
+      "use": "home template, section \"hero\" (seasonal_hero): image",
+      "prompt": "An abundant spring bouquet of blush peonies, garden roses, peach ranunculus and sweet peas in a clear glass vase on a pale oak table against a warm petal-white wall, soft morning window light, a few fallen petals, the bouquet centred so it survives an arched crop, wide landscape composition.",
+      "alt": "Blush peonies, garden roses, peach ranunculus and sweet peas in a glass vase on a pale oak table"
+    },
+    {
+      "key": "events",
+      "size": "1536x1024",
+      "use": "page.events template, section \"hero\" (seasonal_hero): image",
+      "prompt": "A long wedding table set with linen, glass candle holders and low garden arrangements of ivory and blush roses, sweet peas and trailing greenery in a light-filled barn, no people, the central arrangement centred so it survives an arched crop, wide landscape composition.",
+      "alt": "A long wedding table in a light-filled barn, set with low arrangements of ivory and blush roses and sweet peas"
+    },
+    {
+      "key": "story",
+      "size": "1536x1024",
+      "use": "page \"our-story\": the first image in its content (and the collection template's promo tile, see notes)",
+      "prompt": "A florist's hands tying a hand-tied bouquet with natural twine at a pale oak workbench, galvanised buckets of fresh blush, coral and white flowers behind, bright studio daylight, no face visible, wide landscape composition.",
+      "alt": "One of our florists tying a bouquet with twine at the workbench, buckets of fresh flowers behind"
+    }
+  ],
+  "section_content": [
+    {
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "cutoff": {
+          "message": "Free delivery over $85",
+          "link_label": "Delivery & pickup",
+          "link_href": "/pages/delivery"
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "footer": {
+          "tagline": "Seasonal flowers, gathered and delivered in the Hudson Valley."
+        }
+      }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "image": {
+            "$image": "hero"
+          },
+          "occasions": {
+            "from": "collections",
+            "collections": [
+              "birthday",
+              "anniversary",
+              "love-romance",
+              "thank-you",
+              "sympathy",
+              "new-baby"
+            ]
+          },
+          "promises": [
+            {
+              "icon": "truck",
+              "text": "Same-day delivery, order by 2 PM"
+            },
+            {
+              "icon": "gift",
+              "text": "Free handwritten card"
+            },
+            {
+              "icon": "leaf",
+              "text": "Grown here in the valley"
+            }
+          ]
+        },
+        "occasions": {
+          "collections": {
+            "from": "collections",
+            "collections": [
+              "birthday",
+              "anniversary",
+              "love-romance",
+              "thank-you",
+              "sympathy",
+              "new-baby"
+            ]
+          },
+          "collections_two": {
+            "from": "collections",
+            "collections": [
+              "for-her",
+              "for-him",
+              "for-mum",
+              "for-a-friend"
+            ]
+          }
+        },
+        "best-sellers": {
+          "products": {
+            "from": "products",
+            "products": [
+              "garden-party",
+              "sunlit-kitchen",
+              "ruby-romance",
+              "olive-tree",
+              "golden-hour-dried",
+              "fig-cedar-candle",
+              "florists-choice"
+            ]
+          }
+        },
+        "seasonal": {
+          "collection": "winter-whites",
+          "products": {
+            "from": "products",
+            "products": [
+              "winter-whites",
+              "white-orchid",
+              "quiet-grace"
+            ]
+          },
+          "heading": "Winter whites",
+          "text": "Amaryllis, white roses and fresh pine for the quietest months.",
+          "link_label": "Shop winter whites",
+          "link_href": ""
+        },
+        "subscriptions": {
+          "product": "florists-choice"
+        },
+        "delivery": {
+          "delivery_text": "Hand-delivered across Hudson, Catskill, Germantown, Claverack and Ghent. $12, free over $85.",
+          "shops": [
+            {
+              "name": "Honeywort studio",
+              "address": "31 Larkin Lane\nHudson, NY 12534",
+              "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed",
+              "phone": "(518) 555-0142",
+              "note": "Orders placed by 2 PM are ready from 4 PM."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "gift": {
+          "points": [
+            {
+              "icon": "truck",
+              "text": "Hand-delivered by our own team"
+            },
+            {
+              "icon": "gift",
+              "text": "Free handwritten card"
+            },
+            {
+              "icon": "leaf",
+              "text": "Wrapped in recycled paper, no plastic"
+            }
+          ],
+          "details": [
+            {
+              "title": "Delivery and substitutions",
+              "body": "Choose your delivery day above. We make every bouquet on the day, so a stem may be swapped for one of equal value in the same colours."
+            },
+            {
+              "title": "Freshness promise",
+              "body": "If your flowers fade within three days, send us a photo and we will replace them."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "collection"
+      ],
+      "sections": {
+        "products": {
+          "promo_heading": "Flowers on repeat",
+          "promo_text": "Subscribe and save up to 20%",
+          "promo_link_label": "See subscriptions",
+          "promo_href": "/pages/subscriptions",
+          "promo_image": {
+            "$image": "story"
+          },
+          "promo_position": "3"
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.delivery"
+      ],
+      "sections": {
+        "delivery": {
+          "delivery_text": "Hand-delivered across Hudson, Catskill, Germantown, Claverack and Ghent. $12, free over $85.",
+          "shops": [
+            {
+              "name": "Honeywort studio",
+              "address": "31 Larkin Lane\nHudson, NY 12534",
+              "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed",
+              "phone": "(518) 555-0142",
+              "note": "Orders placed by 2 PM are ready from 4 PM."
+            }
+          ]
+        },
+        "faq": {
+          "items": [
+            {
+              "question": "Can I choose a delivery time?",
+              "answer": "We deliver between 11 AM and 6 PM. For a service or a surprise at a set time, tell us in your cart note and we will do our best."
+            },
+            {
+              "question": "What if no one is home?",
+              "answer": "We leave flowers in a shaded, safe spot or with a neighbour and send you a note."
+            },
+            {
+              "question": "Do you deliver on Sundays?",
+              "answer": "Only around Valentine's Day and Mother's Day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.care"
+      ],
+      "sections": {
+        "faq": {
+          "items": [
+            {
+              "question": "Why are my roses drooping?",
+              "answer": "Usually an air bubble in the stem. Recut 2 cm underwater and stand them in deep, cool water for an hour."
+            },
+            {
+              "question": "Should I use the flower food?",
+              "answer": "Yes, it feeds the flowers and keeps the water clean. One sachet per litre."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.subscriptions"
+      ],
+      "sections": {
+        "plans": {
+          "product": "florists-choice"
+        },
+        "faq": {
+          "items": [
+            {
+              "question": "Can I pause or skip?",
+              "answer": "Pause or cancel from your account any time before your next billing date."
+            },
+            {
+              "question": "Can I send a subscription as a gift?",
+              "answer": "Yes: choose the first delivery date and add a card message; we deliver to their address."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.contact"
+      ],
+      "sections": {
+        "contact": {
+          "address": "31 Larkin Lane\nHudson, NY 12534",
+          "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed"
+        },
+        "shops": {
+          "shops": [
+            {
+              "name": "Honeywort studio",
+              "address": "31 Larkin Lane\nHudson, NY 12534",
+              "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed",
+              "phone": "(518) 555-0142",
+              "note": "Orders placed by 2 PM are ready from 4 PM."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.events"
+      ],
+      "sections": {
+        "hero": {
+          "image": {
+            "$image": "events"
+          }
+        },
+        "faq": {
+          "items": [
+            {
+              "question": "How far ahead should we book?",
+              "answer": "Six to nine months for weddings in May to October; a few weeks for smaller events."
+            },
+            {
+              "question": "Do you deliver and set up?",
+              "answer": "Yes, within 40 miles of Hudson. Setup and collection are priced in your proposal."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "theme_settings": {
+    "time_zone": "America/New_York",
+    "closed_dates": "2026-11-26, 2026-12-25, 2026-12-26, 2027-01-01"
+  },
+  "theme_settings_notes": "Section settings are in section_content (templates home, product, collection, page.delivery, page.care, page.subscriptions, page.contact, page.events; groups header, footer). What has no section field:\n- Theme settings: brand announcement empty (the delivery bar carries the delivery line). Store text: cart.note \"Delivery instructions\", cart.note_hint \"Gate code, a safe place to leave them, or the service time for sympathy flowers.\"\n- Content pages: set storefront_ids on every page; the page templates are named in pages[].template (delivery, care, subscriptions, contact, events; our-story uses the default page layout).\n- Shipping (Swell settings): a zone \"Hudson Valley\" (US, ZIPs 12534, 12414, 12526, 12513, 12075), service \"Local delivery\" ($12; free over $85) limited to it, service \"Pick up at the studio\" with pickup on ($0), service \"US ground shipping\" ($9, for dried flowers and gifts), location \"Honeywort studio\" (31 Larkin Lane, Hudson, NY 12534).\n- Products: every bouquet, plant, gift set and the subscription has a required \"Delivery date\" short-text option; the theme turns it into delivery-day pills (keep the name exactly \"Delivery date\"). \"Card message\" is long text (not required). Cross-sell discounts stay empty (Swell's cart doesn't apply them yet). The bundles (birthday-gift-box, hello-baby-box) are Swell bundle products."
+}

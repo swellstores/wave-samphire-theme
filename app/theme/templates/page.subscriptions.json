@@ -1,0 +1,63 @@
+{
+  "title": "Subscriptions",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": {
+        "page": "current",
+        "width": "narrow"
+      }
+    },
+    {
+      "id": "plans",
+      "type": "subscription_plans",
+      "props": {
+        "eyebrow": "Flowers on repeat",
+        "heading": "Choose your rhythm",
+        "text": "Choose how often they arrive. Each delivery is a seasonal bouquet.",
+        "products": {
+          "from": "all",
+          "sort": "best_selling",
+          "limit": 24
+        },
+        "button_label": "See the bouquet",
+        "tone": "peony"
+      }
+    },
+    {
+      "id": "how",
+      "type": "gifting_steps",
+      "props": {
+        "eyebrow": "Subscriptions",
+        "heading": "How it works",
+        "steps": [
+          {
+            "icon": "heart",
+            "title": "Choose a plan",
+            "text": "Pick how often, and the size that suits the room."
+          },
+          {
+            "icon": "truck",
+            "title": "Fresh each time",
+            "text": "A seasonal bouquet arrives on your schedule."
+          },
+          {
+            "icon": "leaf",
+            "title": "Manage it online",
+            "text": "Pause or cancel from your account."
+          }
+        ],
+        "tone": "page"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "props": {
+        "heading": "Subscription questions",
+        "items": []
+      }
+    }
+  ]
+}

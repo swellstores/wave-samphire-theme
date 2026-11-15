@@ -1,0 +1,122 @@
+{
+  "$format": 1,
+  "cutoff": {
+    "$label": "Delivery cutoff",
+    "$notes": {
+      "label": "The delivery bar's name (screen readers)",
+      "within": "Before the cutoff: {time} is the time left, {day} when it arrives (today, tomorrow, on Monday)",
+      "by": "Far from or close to the cutoff: {time} is the cutoff (2:00 PM), {day} when it arrives",
+      "now": "After the cutoff or on a closed day: {day} is when it arrives",
+      "today": "{day} for the same day",
+      "tomorrow": "{day} for the next day",
+      "on_day": "{day} for a later day; {day} is filled in (Monday, or a date)",
+      "hours": "Time left with hours; {hours} and {minutes} are filled in",
+      "minutes": "Time left under an hour; {minutes} is filled in"
+    },
+    "label": "Delivery",
+    "within": "Order within {time} for delivery {day}",
+    "by": "Order by {time} for delivery {day}",
+    "now": "Order now for delivery {day}",
+    "today": "today",
+    "tomorrow": "tomorrow",
+    "on_day": "on {day}",
+    "hours": "{hours}h {minutes}m",
+    "minutes": "{minutes}m"
+  },
+  "gifting": {
+    "$label": "Gifts and delivery days",
+    "$notes": {
+      "earliest": "Line under a product's buy box; {day} is today, tomorrow or a day",
+      "order_within": "After the earliest delivery line, before the cutoff; {time} is the time left",
+      "order_by": "After the earliest delivery line, close to the cutoff; {time} is the cutoff",
+      "pill_today": "A delivery day choice for today",
+      "pill_tomorrow": "A delivery day choice for tomorrow",
+      "upgrade": "Heading above a product's up-sells (bigger sizes, upgrades)",
+      "inside": "Heading above a product's details (stems, colours, height)",
+      "care": "Heading above a product's own care notes",
+      "more": "Link to the care guide page"
+    },
+    "earliest": "Earliest delivery: {day}",
+    "order_within": "order within {time}",
+    "order_by": "order by {time}",
+    "pill_today": "Today",
+    "pill_tomorrow": "Tomorrow",
+    "upgrade": "Make it extra special",
+    "inside": "What's inside",
+    "care": "Caring for it",
+    "more": "Read the care guide"
+  },
+  "plans": {
+    "$label": "Subscription plans",
+    "$notes": {
+      "every_day": "How often a plan delivers, in days",
+      "every_week": "How often a plan delivers, in weeks",
+      "every_month": "How often a plan delivers, in months",
+      "every_year": "How often a plan delivers, in years",
+      "per_delivery": "A plan's price; {price} is filled in",
+      "deliveries": "A plan that ends; {count} is filled in",
+      "choose": "Link on a plan card (to the product, where the shopper subscribes)",
+      "choose_named": "That button's full name (screen readers); {name} is the plan"
+    },
+    "every_day": {
+      "one": "Every day",
+      "other": "Every {count} days"
+    },
+    "every_week": {
+      "one": "Every week",
+      "other": "Every {count} weeks"
+    },
+    "every_month": {
+      "one": "Every month",
+      "other": "Every {count} months"
+    },
+    "every_year": {
+      "one": "Every year",
+      "other": "Every {count} years"
+    },
+    "per_delivery": "{price} a delivery",
+    "deliveries": {
+      "one": "{count} delivery",
+      "other": "{count} deliveries"
+    },
+    "choose": "Subscribe",
+    "choose_named": "Subscribe: {name}"
+  },
+  "shops": {
+    "$label": "Delivery and pickup",
+    "$notes": {
+      "days_all": "Delivery days when the store delivers every day",
+      "days_range": "Delivery days; {from} and {to} are weekdays",
+      "same_day": "The same-day rule; {time} is the cutoff",
+      "next_day": "The next-day rule; {time} is the cutoff",
+      "directions": "Link to a map of a shop's address",
+      "directions_named": "That link's full name (screen readers); {name} is the shop",
+      "phone": "A shop's phone, before the number (screen readers)"
+    },
+    "days_all": "Deliveries every day",
+    "days_range": "Deliveries {from} to {to}",
+    "same_day": "Same-day delivery when you order by {time}",
+    "next_day": "Next-day delivery when you order by {time}",
+    "directions": "Get directions",
+    "directions_named": "Get directions to {name}",
+    "phone": "Phone"
+  },
+  "prices": {
+    "$label": "Shop by price",
+    "$notes": {
+      "under": "A price band with a top only; {max} is filled in",
+      "between": "A price band; {min} and {max} are filled in",
+      "over": "A price band with a bottom only; {min} is filled in"
+    },
+    "under": "Under {max}",
+    "between": "{min} to {max}",
+    "over": "{min} and up"
+  },
+  "occasions": {
+    "$label": "Occasion tiles",
+    "$notes": {
+      "tabs": "The tabs' group name (screen readers)"
+    },
+    "tabs": "Shop by"
+  }
+}

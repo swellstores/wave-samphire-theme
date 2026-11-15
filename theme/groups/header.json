@@ -1,0 +1,24 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": [
+    {
+      "id": "cutoff",
+      "type": "cutoff_bar",
+      "props": {
+        "link_label": "Delivery & pickup",
+        "link_href": "/pages/delivery",
+        "show_announcement": "show",
+        "tone": "peony"
+      }
+    },
+    {
+      "id": "header",
+      "type": "header",
+      "props": {
+        "menu": "main_menu",
+        "layout": "centered"
+      }
+    }
+  ]
+}

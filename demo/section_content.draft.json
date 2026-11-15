@@ -1,0 +1,176 @@
+[
+  {
+    "groups": ["header"],
+    "sections": {
+      "cutoff": {
+        "message": "Free delivery over $85",
+        "link_label": "Delivery & pickup",
+        "link_href": "/pages/delivery"
+      }
+    }
+  },
+  {
+    "groups": ["footer"],
+    "sections": {
+      "footer": {
+        "tagline": "Seasonal flowers, gathered and delivered in the Hudson Valley."
+      }
+    }
+  },
+  {
+    "templates": ["home"],
+    "sections": {
+      "hero": {
+        "image": { "$image": "hero" },
+        "occasions": { "from": "collections", "collections": ["birthday", "anniversary", "love-romance", "thank-you", "sympathy", "new-baby"] },
+        "promises": [
+          { "icon": "truck", "text": "Same-day delivery, order by 2 PM" },
+          { "icon": "gift", "text": "Free handwritten card" },
+          { "icon": "leaf", "text": "Grown here in the valley" }
+        ]
+      },
+      "occasions": {
+        "collections": { "from": "collections", "collections": ["birthday", "anniversary", "love-romance", "thank-you", "sympathy", "new-baby"] },
+        "collections_two": { "from": "collections", "collections": ["for-her", "for-him", "for-mum", "for-a-friend"] }
+      },
+      "best-sellers": {
+        "products": { "from": "products", "products": ["garden-party", "sunlit-kitchen", "ruby-romance", "olive-tree", "golden-hour-dried", "fig-cedar-candle", "florists-choice"] }
+      },
+      "seasonal": {
+        "collection": "winter-whites",
+        "products": { "from": "products", "products": ["winter-whites", "white-orchid", "quiet-grace"] },
+        "heading": "Winter whites",
+        "text": "Amaryllis, white roses and fresh pine for the quietest months.",
+        "link_label": "Shop winter whites",
+        "link_href": ""
+      },
+      "subscriptions": {
+        "product": "florists-choice"
+      },
+      "delivery": {
+        "delivery_text": "Hand-delivered across Hudson, Catskill, Germantown, Claverack and Ghent. $12, free over $85.",
+        "shops": [
+          {
+            "name": "Honeywort studio",
+            "address": "31 Larkin Lane\nHudson, NY 12534",
+            "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed",
+            "phone": "(518) 555-0142",
+            "note": "Orders placed by 2 PM are ready from 4 PM."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["product"],
+    "sections": {
+      "gift": {
+        "points": [
+          { "icon": "truck", "text": "Hand-delivered by our own team" },
+          { "icon": "gift", "text": "Free handwritten card" },
+          { "icon": "leaf", "text": "Wrapped in recycled paper, no plastic" }
+        ],
+        "details": [
+          { "title": "Delivery and substitutions", "body": "Choose your delivery day above. We make every bouquet on the day, so a stem may be swapped for one of equal value in the same colours." },
+          { "title": "Freshness promise", "body": "If your flowers fade within three days, send us a photo and we will replace them." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["collection"],
+    "sections": {
+      "products": {
+        "promo_heading": "Flowers on repeat",
+        "promo_text": "Subscribe and save up to 20%",
+        "promo_link_label": "See subscriptions",
+        "promo_href": "/pages/subscriptions",
+        "promo_image": { "$image": "story" },
+        "promo_position": "3"
+      }
+    }
+  },
+  {
+    "templates": ["page.delivery"],
+    "sections": {
+      "delivery": {
+        "delivery_text": "Hand-delivered across Hudson, Catskill, Germantown, Claverack and Ghent. $12, free over $85.",
+        "shops": [
+          {
+            "name": "Honeywort studio",
+            "address": "31 Larkin Lane\nHudson, NY 12534",
+            "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed",
+            "phone": "(518) 555-0142",
+            "note": "Orders placed by 2 PM are ready from 4 PM."
+          }
+        ]
+      },
+      "faq": {
+        "items": [
+          { "question": "Can I choose a delivery time?", "answer": "We deliver between 11 AM and 6 PM. For a service or a surprise at a set time, tell us in your cart note and we will do our best." },
+          { "question": "What if no one is home?", "answer": "We leave flowers in a shaded, safe spot or with a neighbour and send you a note." },
+          { "question": "Do you deliver on Sundays?", "answer": "Only around Valentine's Day and Mother's Day." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.care"],
+    "sections": {
+      "faq": {
+        "items": [
+          { "question": "Why are my roses drooping?", "answer": "Usually an air bubble in the stem. Recut 2 cm underwater and stand them in deep, cool water for an hour." },
+          { "question": "Should I use the flower food?", "answer": "Yes, it feeds the flowers and keeps the water clean. One sachet per litre." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.subscriptions"],
+    "sections": {
+      "plans": {
+        "product": "florists-choice"
+      },
+      "faq": {
+        "items": [
+          { "question": "Can I pause or skip?", "answer": "Pause or cancel from your account any time before your next billing date." },
+          { "question": "Can I send a subscription as a gift?", "answer": "Yes: choose the first delivery date and add a card message; we deliver to their address." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.contact"],
+    "sections": {
+      "contact": {
+        "address": "31 Larkin Lane\nHudson, NY 12534",
+        "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed"
+      },
+      "shops": {
+        "shops": [
+          {
+            "name": "Honeywort studio",
+            "address": "31 Larkin Lane\nHudson, NY 12534",
+            "hours": "Tuesday to Saturday, 9 AM to 5 PM\nSunday and Monday, closed",
+            "phone": "(518) 555-0142",
+            "note": "Orders placed by 2 PM are ready from 4 PM."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.events"],
+    "sections": {
+      "hero": {
+        "image": { "$image": "events" }
+      },
+      "faq": {
+        "items": [
+          { "question": "How far ahead should we book?", "answer": "Six to nine months for weddings in May to October; a few weeks for smaller events." },
+          { "question": "Do you deliver and set up?", "answer": "Yes, within 40 miles of Hudson. Setup and collection are priced in your proposal." }
+        ]
+      }
+    }
+  }
+]

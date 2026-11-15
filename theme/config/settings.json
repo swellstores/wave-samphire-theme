@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "brand": {
+    "favicon": null,
+    "logo_width": 150,
+    "social": []
+  },
+  "tokens": {
+    "--uk-color-bg": "#fffaf6",
+    "--uk-color-surface": "#ffffff",
+    "--uk-color-muted-bg": "#fbeee9",
+    "--uk-color-tile": "#f6e4de",
+    "--uk-color-ink": "#1d2a23",
+    "--uk-color-heading": "#14211a",
+    "--uk-color-text-muted": "#4d5a52",
+    "--uk-color-text-subtle": "#5d6961",
+    "--uk-color-line": "#efdfd9",
+    "--uk-color-line-strong": "#e2cbc3",
+    "--uk-color-outline": "#9b8a84",
+    "--uk-color-accent": "#b0285a",
+    "--uk-color-accent-strong": "#7c1a3f",
+    "--uk-color-accent-soft": "#fbe3ea",
+    "--uk-color-on-accent": "#ffffff",
+    "--uk-color-on-accent-muted": "#f6cfdc",
+    "--uk-color-highlight": "#f2b93b",
+    "--uk-color-sale": "#b42a2a",
+    "--uk-color-success": "#2f6b4c",
+    "--uk-font-heading": "'Playfair Display', 'Playfair Display Fallback', Georgia, serif",
+    "--uk-font-body": "'DM Sans', 'DM Sans Fallback', Arial, sans-serif",
+    "--uk-font-heading-weight": 500,
+    "--uk-radius-sm": 10,
+    "--uk-radius-md": 18,
+    "--uk-radius-lg": 28,
+    "--uk-radius-pill": 999,
+    "--uk-radius-image": 20,
+    "--uk-type-scale": "large",
+    "--uk-density": "regular",
+    "--uk-width": "wide",
+    "--uk-button-fill": "solid",
+    "--uk-button-case": "none",
+    "--uk-heading-case": "none",
+    "--uk-eyebrow": "caps",
+    "--uk-card": "flat",
+    "--uk-art": "shapes",
+    "--uk-product-image": "portrait",
+    "--uk-product-text": "left",
+    "--uk-motion": "lively",
+    "--uk-heading-leading": 1.08,
+    "--uk-heading-tracking": -0.01,
+    "--uk-body-leading": 1.6,
+    "--uk-button-height": 50,
+    "--uk-button-padding": 28
+  },
+  "fonts": [
+    {
+      "family": "Playfair Display",
+      "source": "google",
+      "weights": [400, 500, 600, 700],
+      "italic": true,
+      "faces": [
+        {
+          "subset": "latin-ext",
+          "style": "italic",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFkD-vYSZviVYUb_rj3ij__anPXDTnojEk7yRZrPJ-M.woff2",
+          "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        },
+        {
+          "subset": "latin",
+          "style": "italic",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFkD-vYSZviVYUb_rj3ij__anPXDTnogkk7yRZrPA.woff2",
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        },
+        {
+          "subset": "latin-ext",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgEM86xRbPQ.woff2",
+          "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        },
+        {
+          "subset": "latin",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2",
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        }
+      ],
+      "fallback": { "local": "Georgia", "size_adjust": 101.4, "ascent": 106.7, "descent": 24.8, "line_gap": 0 }
+    },
+    {
+      "family": "DM Sans",
+      "source": "google",
+      "weights": [400, 500, 700],
+      "faces": [
+        {
+          "subset": "latin-ext",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2",
+          "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+        },
+        {
+          "subset": "latin",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2",
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        }
+      ],
+      "fallback": { "local": "Arial", "size_adjust": 104.5, "ascent": 94.9, "descent": 29.7, "line_gap": 0 }
+    }
+  ]
+}

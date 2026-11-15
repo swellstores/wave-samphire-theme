@@ -1,0 +1,21 @@
+{
+  "id": "samphire",
+  "name": "Samphire",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A fresh, joyful theme for florists and gift shops",
+  "full_description": "A fresh, joyful theme for florists and gift shops: a same-day cutoff on every page, delivery days as one tap in the buy box, card messages and add-ons, shopping by occasion, flower subscriptions, care guides and pickup.",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": ["flowers_gifts"],
+      "styles": ["playful", "refined"],
+      "features": ["delivery_date", "gift_message", "subscriptions", "pickup", "locations", "quick_add", "filters"],
+      "catalog_sizes": ["few", "some"],
+      "best_for": "Florists, plant shops and gift shops that deliver locally",
+      "demo_url": "https://honeywort-demo--oqusn2ys.swell.store/__demo"
+    }
+  }
+}

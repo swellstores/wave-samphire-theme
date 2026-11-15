@@ -1,0 +1,83 @@
+{
+  "fields": [
+    {
+      "type": "field_group",
+      "label": "Delivery rules",
+      "description": "One place for the delivery bar above the header, the product page's delivery days and the Delivery and pickup cards.",
+      "fields": [
+        {
+          "id": "cutoff_time", "label": "Order cutoff", "type": "text", "default": "14:00",
+          "description": "24-hour time, such as 14:00. Leave it empty for no delivery messages and no delivery days."
+        },
+        {
+          "id": "delivery_day", "label": "Orders before the cutoff are delivered", "type": "select", "default": "same_day",
+          "options": [
+            { "value": "same_day", "label": "The same day" },
+            { "value": "next_day", "label": "The next day" }
+          ]
+        },
+        {
+          "id": "closed_days", "label": "No deliveries on", "type": "select", "default": "sun",
+          "options": [
+            { "value": "none", "label": "None (every day)" },
+            { "value": "sun", "label": "Sunday" },
+            { "value": "sat_sun", "label": "Saturday and Sunday" },
+            { "value": "sun_mon", "label": "Sunday and Monday" },
+            { "value": "mon", "label": "Monday" }
+          ]
+        },
+        {
+          "id": "closed_dates", "label": "Closed dates", "type": "text", "default": "",
+          "description": "Days with no deliveries, such as holidays, as YYYY-MM-DD separated by commas."
+        },
+        {
+          "id": "time_zone", "label": "Time zone", "type": "text", "default": "",
+          "description": "Such as America/New_York. Leave it empty for your store country's main time zone."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Product page",
+      "fields": [
+        {
+          "id": "purchase_default", "label": "Chosen first when a product sells both ways", "type": "radio", "default": "standard",
+          "options": [
+            { "value": "standard", "label": "Buy once" },
+            { "value": "subscription", "label": "Subscribe" }
+          ]
+        },
+        {
+          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": false,
+          "description": "Off, each Add to cart sends one gift. Turn it on when shoppers buy several, such as vases or plants."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Product cards",
+      "fields": [
+        { "id": "card_photo_hover", "label": "Show the second photo on hover", "type": "toggle", "default": true },
+        {
+          "id": "quick_add", "label": "Add button", "type": "toggle", "default": true,
+          "description": "On cards of products with nothing to choose, such as a vase or chocolates. A bouquet's card opens its page."
+        },
+        {
+          "id": "card_badges", "label": "Sale and sold-out badges", "type": "toggle", "default": true,
+          "description": "Off, a sold-out product says so beside its price. Badges from product tags are set in each product list."
+        },
+        {
+          "id": "card_rating", "label": "Star rating", "type": "toggle", "default": true,
+          "description": "Shown when a reviews app gives products a rating."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Header",
+      "fields": [
+        { "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true }
+      ]
+    }
+  ]
+}

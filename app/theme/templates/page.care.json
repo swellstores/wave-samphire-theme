@@ -1,0 +1,54 @@
+{
+  "title": "Flower care",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": {
+        "page": "current",
+        "width": "narrow"
+      }
+    },
+    {
+      "id": "care",
+      "type": "care_guide",
+      "props": {
+        "eyebrow": "Flower care",
+        "heading": "Keep them fresh for longer",
+        "intro": "A few minutes of care when they arrive keeps a bouquet beautiful for days.",
+        "steps": [
+          {
+            "icon": "ruler",
+            "title": "Trim the stems",
+            "text": "Cut a little from each stem at an angle before they go into water."
+          },
+          {
+            "icon": "droplet",
+            "title": "Fresh, cool water",
+            "text": "Use a clean vase and change the water every two days."
+          },
+          {
+            "icon": "leaf",
+            "title": "Clear the water line",
+            "text": "Remove any leaves that would sit below the water."
+          },
+          {
+            "icon": "sparkle",
+            "title": "Find a cool spot",
+            "text": "Keep them away from direct sun, heaters and ripening fruit."
+          }
+        ],
+        "layout": "list",
+        "tone": "blush"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "props": {
+        "heading": "Care questions",
+        "items": []
+      }
+    }
+  ]
+}

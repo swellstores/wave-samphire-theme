@@ -16,7 +16,7 @@
         "eyebrow": "",
         "heading": "Flowers for your *big day*",
         "text": "From a single bouquet to a whole venue, tell us about your day and we'll design the flowers around it.",
-        "primary_label": "Start an enquiry",
+        "primary_label": "Start an inquiry",
         "primary_href": "/pages/contact",
         "secondary_label": "",
         "layout": "arch",
@@ -37,7 +37,7 @@
           {
             "icon": "chat",
             "title": "Tell us about it",
-            "text": "The date, the place, the colours and the feeling you want."
+            "text": "The date, the place, the colors and the feeling you want."
           },
           {
             "icon": "sparkle",
@@ -50,7 +50,7 @@
             "text": "Your flowers arrive ready, at the time you agreed with us."
           }
         ],
-        "button_label": "Start an enquiry",
+        "button_label": "Start an inquiry",
         "button_href": "/pages/contact",
         "tone": "page"
       }

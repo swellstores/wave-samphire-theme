@@ -27,7 +27,7 @@ export const schema = {
       item: [
         { id: 'tag', type: 'text', label: 'Tag' },
         { id: 'label', type: 'text', label: 'Badge' },
-        { id: 'tone', type: 'select', label: 'Colour', options: ['leaf', 'buttercup', 'peony', 'stem'], default: 'peony' },
+        { id: 'tone', type: 'select', label: 'Color', options: ['leaf', 'buttercup', 'peony', 'stem'], default: 'peony' },
       ],
       default: [{ tag: 'same-day', label: 'Same-day', tone: 'leaf' }, { tag: 'bestseller', label: 'Bestseller', tone: 'buttercup' }, { tag: 'new', label: 'New', tone: 'peony' }],
     },
@@ -50,9 +50,9 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
   blocks: { types: ['text'], max: 4 },
 } as const;

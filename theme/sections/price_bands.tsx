@@ -18,9 +18,9 @@ export const schema = {
       default: [{ min: '', max: '50' }, { min: '50', max: '100' }, { min: '100', max: '' }],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'blush'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

@@ -16,9 +16,9 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Link label', default: 'Delivery & pickup' },
     { id: 'link_href', type: 'url', label: 'Link', default: '/pages/delivery' },
     { id: 'show_announcement', type: 'select', label: 'Store-wide announcement (theme settings)', options: ['show', 'hide'], default: 'show' },
-    { id: 'tone', type: 'select', label: 'Colour', options: ['peony', 'stem', 'blush', 'leaf'], default: 'peony' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'tone', type: 'select', label: 'Color', options: ['peony', 'stem', 'blush', 'leaf'], default: 'peony' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

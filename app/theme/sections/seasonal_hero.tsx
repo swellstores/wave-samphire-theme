@@ -5,7 +5,7 @@ import type { CollectionData, ImageData, SiteInfo } from 'ui-kit';
 // The home page's opening: a seasonal photo in an arched frame beside the words (or full width behind them), a
 // headline whose *starred* words turn to the italic accent, two buttons, up to three promises the merchant writes (none
 // by default: they are claims), and pills for the store's own categories (occasions). Without a photo, an original
-// bouquet drawn in the store's colours, so a new store looks finished. The headline is the page's h1 on the home page,
+// bouquet drawn in the store's colors, so a new store looks finished. The headline is the page's h1 on the home page,
 // an h2 elsewhere (a content page's own title, from page_content above it, is that page's h1).
 export const schema = {
   label: 'Seasonal hero',
@@ -17,7 +17,7 @@ export const schema = {
     { id: 'primary_href', type: 'url', label: 'Main button link', default: '/products' },
     { id: 'secondary_label', type: 'text', label: 'Second button', default: 'Browse occasions' },
     { id: 'secondary_href', type: 'url', label: 'Second button link', default: '/categories' },
-    { id: 'image', type: 'image', label: 'Photo (empty: a bouquet drawn in your colours)' },
+    { id: 'image', type: 'image', label: 'Photo (empty: a bouquet drawn in your colors)' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['arch', 'full'], default: 'arch' },
     { id: 'decor', type: 'select', label: 'Sun and ring beside the arch', options: ['show', 'hide'], default: 'show' },
     {
@@ -32,9 +32,9 @@ export const schema = {
     { id: 'occasions_label', type: 'text', label: 'Label before the category pills', default: 'Shop for' },
     { id: 'occasions', type: 'collection_list', label: 'Category pills', max: 8, default: { from: 'top', limit: 6 } },
     { id: 'tone', type: 'select', label: 'Background', options: ['blush', 'page', 'peony'], default: 'blush' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -109,7 +109,7 @@ function starred(text: string): ReactNode[] {
   return text.split(/\*([^*]+)\*/).map((part, i) => (i % 2 ? <em key={i}>{part}</em> : part));
 }
 
-// An original bouquet in the store's colours (classes in styles): a paper cone, a ribbon, a peony, a daisy, a tulip and
+// An original bouquet in the store's colors (classes in styles): a paper cone, a ribbon, a peony, a daisy, a tulip and
 // sprigs of berries.
 function Bouquet() {
   return (

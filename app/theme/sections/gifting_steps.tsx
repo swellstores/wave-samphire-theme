@@ -1,6 +1,6 @@
 import { Icon, sectionColours } from 'ui-kit';
 
-// How sending works (or how a subscription works): a centred heading and three or four steps on one line joined by a
+// How sending works (or how a subscription works): a centered heading and three or four steps on one line joined by a
 // dotted stem, each a numbered bloom with an icon, a title and a line, then an optional button. The words are the
 // merchant's; the shipped ones describe what this theme does (choose, pick a day, add a message) and promise nothing
 // more.
@@ -26,9 +26,9 @@ export const schema = {
     { id: 'button_label', type: 'text', label: 'Button' },
     { id: 'button_href', type: 'url', label: 'Button link', default: '/products' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'blush', 'peony'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

@@ -2,13 +2,13 @@ import { Image, Price, sectionColours } from 'ui-kit';
 import type { CollectionData, ImageData, ProductList, Translate } from 'ui-kit';
 
 // A seasonal collection in the spotlight: one big photo (the section's, else the category's, else an original flower
-// in the store's colours), the merchant's words and a few of its products as small cards. With a category picked, its
+// in the store's colors), the merchant's words and a few of its products as small cards. With a category picked, its
 // name is the heading when the section has none, and the link goes to it.
 export const schema = {
   label: 'Collection spotlight',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'In season' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the category\'s name)', default: 'Seasonal favourites' },
+    { id: 'heading', type: 'text', label: 'Heading (empty: the category\'s name)', default: 'Seasonal favorites' },
     { id: 'text', type: 'textarea', label: 'Text' },
     { id: 'collection', type: 'collection', label: 'Category (its link, name and photo)' },
     { id: 'products', type: 'product_list', label: 'Products', max: 4, default: { from: 'all', sort: 'newest', limit: 3 } },
@@ -17,9 +17,9 @@ export const schema = {
     { id: 'link_href', type: 'url', label: 'Link (empty: the category)', default: '/products' },
     { id: 'image_side', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },
     { id: 'tone', type: 'select', label: 'Background', options: ['blush', 'page', 'leaf'], default: 'leaf' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -66,7 +66,7 @@ type Props = {
   link_label?: string; link_href?: string; image_side?: string; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// An original stem of blooms in the store's colours, for a spotlight without a photo.
+// An original stem of blooms in the store's colors, for a spotlight without a photo.
 function Stems() {
   return (
     <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">

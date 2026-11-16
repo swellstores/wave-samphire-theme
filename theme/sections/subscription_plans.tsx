@@ -18,9 +18,9 @@ export const schema = {
     { id: 'image', type: 'image', label: 'Photo (empty: the product\'s)' },
     { id: 'button_label', type: 'text', label: 'Button under the plans (empty: none)', default: 'See the bouquet' },
     { id: 'tone', type: 'select', label: 'Background', options: ['blush', 'page', 'peony'], default: 'peony' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

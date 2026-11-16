@@ -5,7 +5,7 @@ import type { CollectionData, SiteInfo, Translate } from 'ui-kit';
 // Shop by occasion (and, optionally, by recipient): the store's categories as photo tiles with an arched top (or round,
 // or square), each its photo and name, linking to the category. With a second list, two tabs switch between them
 // without a script (radio buttons; where a browser can't, both lists show). On phones the tiles are one row that swipes
-// sideways. A category without a photo gets an original flower drawn in the store's colours. The categories page's
+// sideways. A category without a photo gets an original flower drawn in the store's colors. The categories page's
 // own list (page_list) has the page's heading.
 export const schema = {
   label: 'Occasion tiles',
@@ -22,9 +22,9 @@ export const schema = {
     { id: 'columns', type: 'select', label: 'Tiles in a row (at most)', options: ['6', '5', '4', '3'], default: '6' },
     { id: 'page_list', type: 'select', label: 'The categories page\'s own list (its heading is the page\'s)', options: ['no', 'yes'], default: 'no' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'blush'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -86,7 +86,7 @@ type Props = {
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// An original flower in the store's colours, for a category without a photo: kind picks it (daisy, peony, tulip, sprig).
+// An original flower in the store's colors, for a category without a photo: kind picks it (daisy, peony, tulip, sprig).
 function Bloom({ kind }: { kind: number }) {
   const k = kind % 4;
   return (

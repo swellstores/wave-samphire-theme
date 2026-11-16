@@ -4,6 +4,9 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A fresh, joyful theme for florists and gift shops",
+  "price": 149,
+  "orig_price": 250,
+  "price_interval": "once",
   "theme": {
     "storefront": {
       "app": "wave"

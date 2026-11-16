@@ -13,9 +13,9 @@
       "id": "plans",
       "type": "subscription_plans",
       "props": {
-        "eyebrow": "Flowers on repeat",
-        "heading": "Choose your rhythm",
-        "text": "Choose how often they arrive. Each delivery is a seasonal bouquet.",
+        "eyebrow": "Subscriptions",
+        "heading": "Choose a plan",
+        "text": "Choose how often they arrive.",
         "products": {
           "from": "all",
           "sort": "best_selling",

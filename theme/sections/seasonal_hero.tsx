@@ -11,8 +11,8 @@ export const schema = {
   label: 'Seasonal hero',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'heading', type: 'text', label: 'Headline (put *stars* around words to set them in italics)', default: 'Flowers for *every* feeling' },
-    { id: 'text', type: 'textarea', label: 'Text', default: 'Seasonal bouquets, plants and thoughtful gifts for the people you love.' },
+    { id: 'heading', type: 'text', label: 'Headline (put *stars* around words to set them in italics)', default: 'Flowers for *every* occasion' },
+    { id: 'text', type: 'textarea', label: 'Text', default: 'Shop bouquets, plants and gifts.' },
     { id: 'primary_label', type: 'text', label: 'Main button', default: 'Shop flowers' },
     { id: 'primary_href', type: 'url', label: 'Main button link', default: '/products' },
     { id: 'secondary_label', type: 'text', label: 'Second button', default: 'Browse occasions' },

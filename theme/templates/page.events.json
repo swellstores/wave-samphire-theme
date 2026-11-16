@@ -14,8 +14,8 @@
       "type": "seasonal_hero",
       "props": {
         "eyebrow": "",
-        "heading": "Flowers for your *big day*",
-        "text": "From a single bouquet to a whole venue, tell us about your day and we'll design the flowers around it.",
+        "heading": "Event *flowers*",
+        "text": "Tell us about your event and we'll get back to you.",
         "primary_label": "Start an inquiry",
         "primary_href": "/pages/contact",
         "secondary_label": "",
@@ -31,8 +31,8 @@
       "id": "how",
       "type": "gifting_steps",
       "props": {
-        "eyebrow": "How we work",
-        "heading": "From first idea to the last petal",
+        "eyebrow": "Events",
+        "heading": "How it works",
         "steps": [
           {
             "icon": "chat",

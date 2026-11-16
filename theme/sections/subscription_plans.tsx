@@ -10,9 +10,9 @@ import type { ImageData, ProductData, ProductList, SubscriptionPlan, Translate }
 export const schema = {
   label: 'Subscription plans',
   fields: [
-    { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'Flowers on repeat' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'A fresh bouquet, every time' },
-    { id: 'text', type: 'textarea', label: 'Text', default: 'Choose how often they arrive. Each delivery is a seasonal bouquet.' },
+    { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'Subscriptions' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'Flower subscriptions' },
+    { id: 'text', type: 'textarea', label: 'Text', default: 'Choose how often they arrive.' },
     { id: 'product', type: 'product', label: 'Subscription product (empty: the first best seller with plans)' },
     { id: 'products', type: 'product_list', label: 'Where to look when none is picked', max: 24, default: { from: 'all', sort: 'best_selling', limit: 24 } },
     { id: 'image', type: 'image', label: 'Photo (empty: the product\'s)' },

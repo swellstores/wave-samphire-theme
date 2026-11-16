@@ -3095,6 +3095,56 @@
           ]
         }
       }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "heading": "Flowers for *every* feeling",
+          "text": "Seasonal bouquets, plants and thoughtful gifts for the people you love."
+        },
+        "best-sellers": {
+          "eyebrow": "Loved this week"
+        },
+        "subscriptions": {
+          "eyebrow": "Flowers on repeat",
+          "heading": "A fresh bouquet, every time",
+          "text": "Choose how often they arrive. Each delivery is a seasonal bouquet."
+        },
+        "newsletter": {
+          "heading": "Seasonal notes",
+          "text": "New flowers, care tips and the odd treat, a few times a season."
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.events"
+      ],
+      "sections": {
+        "hero": {
+          "heading": "Flowers for your *big day*",
+          "text": "From a single bouquet to a whole venue, tell us about your day and we'll design the flowers around it."
+        },
+        "how": {
+          "eyebrow": "How we work",
+          "heading": "From first idea to the last petal"
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.subscriptions"
+      ],
+      "sections": {
+        "plans": {
+          "eyebrow": "Flowers on repeat",
+          "heading": "Choose your rhythm",
+          "text": "Choose how often they arrive. Each delivery is a seasonal bouquet."
+        }
+      }
     }
   ],
   "theme_settings": {

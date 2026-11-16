@@ -5,8 +5,8 @@
       "id": "hero",
       "type": "seasonal_hero",
       "props": {
-        "heading": "Flowers for *every* feeling",
-        "text": "Seasonal bouquets, plants and thoughtful gifts for the people you love.",
+        "heading": "Flowers for *every* occasion",
+        "text": "Shop bouquets, plants and gifts.",
         "primary_label": "Shop flowers",
         "primary_href": "/products",
         "secondary_label": "Browse occasions",
@@ -66,7 +66,7 @@
         "tone": "page",
         "layout": "grid",
         "columns": "4",
-        "eyebrow": "Loved this week",
+        "eyebrow": "",
         "heading": "Best sellers",
         "link_label": "Shop all flowers",
         "link_href": "/products",
@@ -106,7 +106,7 @@
       "props": {
         "eyebrow": "In season",
         "heading": "New this season",
-        "text": "Fresh arrivals from the studio, while the season lasts.",
+        "text": "See what's new this season.",
         "products": {
           "from": "all",
           "sort": "newest",
@@ -122,9 +122,9 @@
       "id": "subscriptions",
       "type": "subscription_plans",
       "props": {
-        "eyebrow": "Flowers on repeat",
-        "heading": "A fresh bouquet, every time",
-        "text": "Choose how often they arrive. Each delivery is a seasonal bouquet.",
+        "eyebrow": "Subscriptions",
+        "heading": "Flower subscriptions",
+        "text": "Choose how often they arrive.",
         "products": {
           "from": "all",
           "sort": "best_selling",
@@ -179,8 +179,8 @@
       "id": "newsletter",
       "type": "email_signup",
       "props": {
-        "heading": "Seasonal notes",
-        "text": "New flowers, care tips and the odd treat, a few times a season.",
+        "heading": "Stay in touch",
+        "text": "Sign up to get emails from us.",
         "button_label": "Sign up"
       }
     }

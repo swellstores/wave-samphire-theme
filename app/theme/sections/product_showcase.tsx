@@ -187,7 +187,7 @@ export default function ProductShowcase(p: Props) {
   const promo = p.promo_heading ? (
     <li key="promo">
       <a className="fl-promo" href={links.promo}>
-        {p.promo_image && p.promo_image.url ? <Image image={p.promo_image} alt="" sizes={sizes} /> : null}
+        {p.promo_image && p.promo_image.url ? <Image image={{ ...p.promo_image, alt: '' }} alt="" sizes={sizes} /> : null}
         <span className="fl-promo-words">
           <span className="fl-promo-title">{p.promo_heading}</span>
           {p.promo_text ? <span style={{ fontSize: 'var(--uk-text-sm)' }}>{p.promo_text}</span> : null}

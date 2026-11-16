@@ -1,6 +1,6 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
-  "core": "../../theme-core",
+  "core": "../../wave/theme-core",
   "theme": "../../theme-florist",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
@@ -52,7 +52,7 @@
     "theme/sections/price_bands.tsx": "3f863017109e6753774d807ea98d240b46ba83cb62a31b6c311982561853c3bd",
     "theme/sections/product_details.tsx": "c5ffb21c1fab78e32f6cf8b933dd9a7b4699a7c54b7b0280035b29b499a576d1",
     "theme/sections/product_grid.tsx": "944c64f885ada7633ba441780853a60462d2a477ff687109331e87cffd657d89",
-    "theme/sections/product_showcase.tsx": "a0b47dc17ba86126db5ebcd81072873f4b20516382a3552ffca0849dfc2fb365",
+    "theme/sections/product_showcase.tsx": "61c0b24c4d84b3a91b2c4b989ff55ade32c299aa020b9eddfa5981424260d482",
     "theme/sections/search_results.tsx": "b53c7decb404536571f528966765c7e123510863cd75f04c53fc8356021b277d",
     "theme/sections/seasonal_hero.tsx": "425398c68bf49510d8ea1942e6a051bfc712dc0e55aedb6d95cab8a539c9df26",
     "theme/sections/subscription_plans.tsx": "1f66f12fa958c1cc935d1791943d394fb8bb67566b864a0de4f80061c2142034",

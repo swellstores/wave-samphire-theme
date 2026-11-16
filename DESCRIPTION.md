@@ -12,8 +12,8 @@ Samphire is a fresh, joyful theme for florists, plant shops and gift shops that 
 
 **Pages for how florists work.** Ready layouts for delivery and pickup with shop cards (address, hours, phone, directions), care, subscriptions, contact, and weddings and events.
 
-**Make it yours in Wave.** Every section has its own layout and colours, and the delivery rules live in one place in the theme settings. Edit any page in the Wave editor, or ask its AI agent for a new section or new colours and fonts. Until you add photos, blooms drawn in your colours fill the frames.
+**Make it yours in Wave.** Every section has its own layout and colors, and the delivery rules live in one place in the theme settings. Edit any page in the Wave editor, or ask its AI agent for a new section or new colors and fonts. Until you add photos, blooms drawn in your colors fill the frames.
 
-**Light and accessible.** Samphire adds no JavaScript of its own: date pills, tabs, filters and quick add work as plain forms and links. Images load lazily with their sizes set, motion stops for shoppers who ask for reduced motion, and the shipped colours meet WCAG AA contrast.
+**Light and accessible.** Samphire adds no JavaScript of its own: date pills, tabs, filters and quick add work as plain forms and links. Images load lazily with their sizes set, motion stops for shoppers who ask for reduced motion, and the shipped colors meet WCAG AA contrast.
 
 **Good to know.** Delivery days appear only on products with a "Delivery date" text option, and card messages need a "Card message" text option. Swell doesn't check the chosen date, there are no time slots or postcode checks, and the countdown is set when the page is served rather than ticking live. Confirm the starting rules (2 PM cutoff, closed Sundays) at setup. Pickup is a shipping service in Swell chosen at checkout, and shop hours are typed into the theme. There is no quick view, photo zoom, wishlist or recently viewed.

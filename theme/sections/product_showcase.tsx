@@ -179,7 +179,9 @@ export default function ProductShowcase(p: Props) {
     badges: Array.isArray(p.badges) ? p.badges : [], sale: ts.card_badges !== false, swap: ts.card_photo_hover !== false, quick: ts.quick_add !== false,
     rating: ts.card_rating !== false, level: p.heading && !searching ? 3 : 2,
   };
-  const sizes = row ? '(max-width: 900px) 44vw, 25vw' : `(max-width: 900px) 50vw, ${Math.round(100 / cols)}vw`;
+  // a card's width: two columns up to 900 px (a row: 44% of the container), else cols columns of the wide container
+  const at = (n: number) => Math.round(n * 100) / 100;
+  const sizes = `(max-width: 900px) ${row ? 'calc(44vw - 21px)' : 'calc(50vw - 30px)'}, (max-width: 1200px) calc(${at(100 / cols)}vw - ${at((96 + (cols - 1) * 24) / cols)}px), ${at((1104 - (cols - 1) * 24) / cols)}px`;
   const promoAt = p.promo_heading ? Math.min(Number(p.promo_position) || 3, items.length) : -1;
   const links = { more: p.link_href, promo: p.promo_href };
   const promo = p.promo_heading ? (

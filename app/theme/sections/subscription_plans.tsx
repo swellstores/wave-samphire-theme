@@ -98,7 +98,7 @@ export default function SubscriptionPlans(p: Props) {
             {p.eyebrow ? <p className="uk-eyebrow">{p.eyebrow}</p> : null}
             {p.heading ? <h2 className="uk-heading">{p.heading}</h2> : null}
             {p.text ? <p className="fl-subs-text">{p.text}</p> : null}
-            {photo ? <div className="fl-subs-photo"><Image image={photo} alt="" sizes="(max-width: 900px) 260px, 420px" /></div> : null}
+            {photo ? <div className="fl-subs-photo"><Image image={photo} alt="" sizes="(max-width: 900px) 220px, 300px" /></div> : null}
           </div>
           <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: 'start' }}>
             <ul className="fl-plans" style={{ width: '100%' }}>

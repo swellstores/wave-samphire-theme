@@ -104,7 +104,7 @@ export default function CollectionSpotlight(p: Props) {
     <section style={{ padding: 'var(--uk-section-md) 0', background: TONES[toneKey] || undefined, ...sectionColours(p) }}>
       <div className="uk-container uk-container--wide">
         <div className={p.image_side === 'right' ? 'fl-spot fl-spot--right' : 'fl-spot'}>
-          <div className="fl-spot-photo">{photo ? <Image image={photo} alt="" sizes="(max-width: 900px) 100vw, 50vw" /> : <Stems />}</div>
+          <div className="fl-spot-photo">{photo ? <Image image={photo} alt="" sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(47vw - 48px), 516px" /> : <Stems />}</div>
           <div className="fl-spot-words">
             {p.eyebrow ? <p className="uk-eyebrow">{p.eyebrow}</p> : null}
             {heading ? <h2 className="uk-heading">{heading}</h2> : null}
@@ -115,7 +115,7 @@ export default function CollectionSpotlight(p: Props) {
                 {items.map((x) => (
                   <li key={x.id}>
                     <a className="fl-mini" href={x.url}>
-                      <span className="fl-mini-photo">{x.image ? <Image image={x.image} alt="" sizes="(max-width: 900px) 44vw, 15vw" /> : null}</span>
+                      <span className="fl-mini-photo">{x.image ? <Image image={x.image} alt="" sizes="(max-width: 900px) calc(33.33vw - 27px), (max-width: 1200px) calc(15.67vw - 27px), 161px" /> : null}</span>
                       <span className="fl-mini-name">{x.name}</span>
                       <Price price={x.price} compare={x.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} />
                     </a>

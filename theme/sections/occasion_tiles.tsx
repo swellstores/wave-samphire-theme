@@ -119,7 +119,11 @@ function Bloom({ kind }: { kind: number }) {
   );
 }
 
-function Tiles({ list, shape, page, level, panel }: { list: CollectionData[]; shape: string; page: boolean; level: 2 | 3; panel: string }) {
+function Tiles({ list, shape, page, level, panel, cols }: { list: CollectionData[]; shape: string; page: boolean; level: 2 | 3; panel: string; cols: number }) {
+  // a tile's width: 40% of the scroller up to 760 px (the categories page: half the container), else cols in a row
+  const at = (n: number) => Math.round(n * 100) / 100;
+  const gaps = (cols - 1) * 16;
+  const sizes = `(max-width: 760px) ${page ? 'calc(50vw - 32px)' : 'calc(40vw - 19px)'}, (max-width: 900px) calc(${at(100 / cols)}vw - ${at((48 + gaps) / cols)}px), (max-width: 1200px) calc(${at(100 / cols)}vw - ${at((96 + gaps) / cols)}px), ${at((1104 - gaps) / cols)}px`;
   const name = (text: string) => (level === 2
     ? <h2 className="fl-tile-name" style={{ margin: 0, fontWeight: 'var(--uk-font-heading-weight, 500)' }}>{text}</h2>
     : <h3 className="fl-tile-name" style={{ margin: 0, fontWeight: 'var(--uk-font-heading-weight, 500)' }}>{text}</h3>);
@@ -129,7 +133,7 @@ function Tiles({ list, shape, page, level, panel }: { list: CollectionData[]; sh
         <li key={c.id}>
           <a className="fl-tile" href={c.url}>
             <span className={c.image ? 'fl-tile-photo' : `fl-tile-photo fl-bg-${(i % 4) + 1}`}>
-              {c.image ? <Image image={c.image} alt="" sizes="(max-width: 760px) 40vw, 16vw" /> : <Bloom kind={i} />}
+              {c.image ? <Image image={c.image} alt="" sizes={sizes} /> : <Bloom kind={i} />}
             </span>
             {name(c.name)}
           </a>
@@ -175,8 +179,8 @@ export default function OccasionTiles(p: Props) {
               <label className="fl-tab" htmlFor={`${id}-two`}>{p.tab_two}</label>
             </fieldset>
           ) : null}
-          {one.length ? <Tiles list={one} shape={shape} page={own} level={level} panel="fl-panel--one" /> : null}
-          {tabs ? <Tiles list={two} shape={shape} page={false} level={level} panel="fl-panel--two" /> : two.length && !one.length ? <Tiles list={two} shape={shape} page={own} level={level} panel="" /> : null}
+          {one.length ? <Tiles list={one} shape={shape} page={own} level={level} panel="fl-panel--one" cols={cols} /> : null}
+          {tabs ? <Tiles list={two} shape={shape} page={false} level={level} panel="fl-panel--two" cols={cols} /> : two.length && !one.length ? <Tiles list={two} shape={shape} page={own} level={level} panel="" cols={cols} /> : null}
           {own && !one.length && !two.length ? <p style={{ margin: 0, color: 'var(--uk-color-text-muted)' }}>{t('collection.no_categories')}</p> : null}
         </div>
       </div>

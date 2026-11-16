@@ -180,7 +180,7 @@ export default function SeasonalHero(p: Props) {
       ) : null}
     </div>
   );
-  const art = photo ? <Image image={photo} sizes={full ? '100vw' : '(max-width: 900px) 100vw, 46vw'} priority /> : <Bouquet />;
+  const art = photo ? <Image image={photo} sizes={full ? '100vw' : '(max-width: 568px) calc(100vw - 48px), (max-width: 900px) 520px, (max-width: 1200px) calc(44.65vw - 46px), 490px'} priority /> : <Bouquet />;
   const toneKey = p.tone ?? 'blush';
   const tone = TONES[toneKey] ?? TONES.blush;
   if (full) {

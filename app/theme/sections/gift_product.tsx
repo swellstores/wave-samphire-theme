@@ -255,7 +255,7 @@ export default function GiftProduct(p: Props) {
         <div className="fl-pp">
           <div className="fl-gallery">
             <div className={p.photo_shape === 'arch' ? 'fl-main fl-main--arch' : 'fl-main'}>
-              {main ? <Image image={main} sizes="(max-width: 900px) 100vw, 55vw" priority variantImage /> : <span className="fl-main-empty"><Icon name="gift" size={72} /></span>}
+              {main ? <Image image={main} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(52.25vw - 53px), 574px" priority variantImage /> : <span className="fl-main-empty"><Icon name="gift" size={72} /></span>}
             </div>
             {photos.length > 1 ? (
               <ul className="fl-thumbs">

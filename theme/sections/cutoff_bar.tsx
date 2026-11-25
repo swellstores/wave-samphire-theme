@@ -44,7 +44,7 @@ type Props = {
   show_announcement?: string; tone?: string; background_colour?: string; text_colour?: string;
 };
 
-// ---- delivery rules (the same code in cutoff_bar, gift_product and delivery_info: sections can't share a module) ----
+// ---- delivery rules (the same code in cutoff_bar, delivery_info and the gift_options and delivery_estimate blocks: modules can't share code) ----
 // The rules themselves are the theme's own settings (site.theme_settings), one place for the delivery bar, the product
 // page and the delivery cards; a value of the wrong kind, or none, is the default.
 function rulesOf(site: SiteInfo | undefined) {

@@ -78,7 +78,7 @@ type Props = {
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// ---- delivery rules: the parts this section needs (the rest of the shared code is in cutoff_bar and gift_product) ----
+// ---- delivery rules: the parts this section needs (the rest of the shared code is in cutoff_bar and the gift_options block) ----
 // The rules themselves are the theme's own settings (site.theme_settings), one place for the delivery bar, the product
 // page and the delivery cards; a value of the wrong kind, or none, is the default.
 function rulesOf(site: SiteInfo | undefined) {

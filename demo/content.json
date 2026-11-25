@@ -2930,28 +2930,163 @@
       ],
       "sections": {
         "gift": {
-          "points": [
+          "blocks": [
             {
-              "icon": "truck",
-              "text": "Hand-delivered by our own team"
+              "id": "product_breadcrumbs",
+              "type": "product_breadcrumbs",
+              "props": {}
             },
             {
-              "icon": "gift",
-              "text": "Free handwritten card"
+              "id": "tag_badges",
+              "type": "tag_badges",
+              "props": {
+                "badges": [
+                  {
+                    "tag": "same-day",
+                    "label": "Same-day",
+                    "tone": "leaf"
+                  },
+                  {
+                    "tag": "bestseller",
+                    "label": "Bestseller",
+                    "tone": "buttercup"
+                  },
+                  {
+                    "tag": "new",
+                    "label": "New",
+                    "tone": "peony"
+                  }
+                ]
+              }
             },
             {
-              "icon": "leaf",
-              "text": "Wrapped in recycled paper, no plastic"
-            }
-          ],
-          "details": [
-            {
-              "title": "Delivery and substitutions",
-              "body": "Choose your delivery day above. We make every bouquet on the day, so a stem may be swapped for one of equal value in the same colours."
+              "id": "product_title",
+              "type": "product_title",
+              "props": {}
             },
             {
-              "title": "Freshness promise",
-              "body": "If your flowers fade within three days, send us a photo and we will replace them."
+              "id": "product_rating",
+              "type": "product_rating",
+              "props": {}
+            },
+            {
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
+            },
+            {
+              "id": "gift_options",
+              "type": "gift_options",
+              "props": {
+                "date_option": "Delivery date",
+                "date_days": "7"
+              }
+            },
+            {
+              "id": "purchase_choice",
+              "type": "purchase_choice",
+              "props": {}
+            },
+            {
+              "id": "add_ons",
+              "type": "add_ons",
+              "props": {
+                "products": {
+                  "from": "cross_sells",
+                  "limit": 2
+                }
+              }
+            },
+            {
+              "id": "product_quantity",
+              "type": "product_quantity",
+              "props": {},
+              "hidden": true
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "delivery_estimate",
+              "type": "delivery_estimate",
+              "props": {}
+            },
+            {
+              "id": "gift_promises",
+              "type": "gift_promises",
+              "props": {
+                "points": [
+                  {
+                    "icon": "truck",
+                    "text": "Hand-delivered by our own team"
+                  },
+                  {
+                    "icon": "gift",
+                    "text": "Free handwritten card"
+                  },
+                  {
+                    "icon": "leaf",
+                    "text": "Wrapped in recycled paper, no plastic"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "upgrade_picks",
+              "type": "upgrade_picks",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "limit": 3
+                }
+              }
+            },
+            {
+              "id": "product_description",
+              "type": "product_description",
+              "props": {}
+            },
+            {
+              "id": "gift_set_items",
+              "type": "gift_set_items",
+              "props": {}
+            },
+            {
+              "id": "whats_inside",
+              "type": "whats_inside",
+              "props": {
+                "leave_out": "Care, Care instructions, Vase life"
+              }
+            },
+            {
+              "id": "care_notes",
+              "type": "care_notes",
+              "props": {
+                "names": "Care, Care instructions, Vase life",
+                "href": "/pages/care"
+              }
+            },
+            {
+              "id": "collapsible_row",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Delivery and substitutions",
+                "text": "Choose your delivery day above. We make every bouquet on the day, so a stem may be swapped for one of equal value in the same colors.",
+                "policies": "hide",
+                "open": "closed"
+              }
+            },
+            {
+              "id": "collapsible_row_2",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Freshness promise",
+                "text": "If your flowers fade within three days, send us a photo and we will replace them.",
+                "policies": "hide",
+                "open": "closed"
+              }
             }
           ]
         }

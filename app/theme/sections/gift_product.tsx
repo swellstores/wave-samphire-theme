@@ -6,10 +6,12 @@ import type { ProductData, SiteInfo, Translate } from 'ui-kit';
 // (2026-11-25; ui-kit ProductInfo: one product form for the price, options, purchase options, add-on ticks, quantity
 // and button wherever they sit). By default as before: the trail, its tag badges, the name and rating, the price, every
 // option with the delivery date as day pills (the Options and delivery day block), purchase options (the theme's
-// setting chooses the first), add-on ticks from the cross-sells, the quantity box (hidden), the button, the earliest
+// setting chooses the first), add-on ticks from the cross-sells, the quantity box (with the Quantity box theme setting
+// on), the button, the earliest
 // delivery day from the theme's delivery rules, the merchant's promises, the up-sells, the description, a gift set's
 // items (a Swell bundle), what's inside (the product's attributes) and its care notes with a link to the care guide;
-// the merchant's notes are collapsible rows. The core blocks take the theme's type here (styles below). The retired
+// the merchant's notes are collapsible rows. The badges join the name in the heading (ProductInfo heading). The core
+// blocks take the theme's type here (styles below). The retired
 // fields are what blocks hold now; a template from before blocks is read with the default blocks. Only the page's own
 // product has the page's h1 and the primary form.
 export const schema = {
@@ -51,7 +53,8 @@ export const schema = {
   ],
   blocks: {
     types: [
-      'product_breadcrumbs', 'tag_badges', 'product_title', 'product_rating', 'product_price', 'gift_options', 'purchase_choice', 'add_ons', 'product_quantity', 'add_to_cart',
+      'product_breadcrumbs', 'tag_badges', 'product_title', 'product_rating', 'product_price', 'gift_options', 'purchase_choice', 'add_ons', 'quantity_box', 'product_quantity',
+      'add_to_cart',
       'delivery_estimate', 'gift_promises', 'upgrade_picks', 'product_description', 'gift_set_items', 'whats_inside', 'care_notes', 'collapsible_row', 'text', 'app_block',
     ],
     max: 30,
@@ -59,12 +62,22 @@ export const schema = {
       { type: 'product_breadcrumbs' },
       { type: 'tag_badges', props: { badges: [{ tag: 'same-day', label: 'Same-day', tone: 'leaf' }, { tag: 'bestseller', label: 'Bestseller', tone: 'buttercup' }, { tag: 'new', label: 'New', tone: 'peony' }] } },
       { type: 'product_title' }, { type: 'product_rating' }, { type: 'product_price' }, { type: 'gift_options', props: { date_option: 'Delivery date', date_days: '7' } },
-      { type: 'purchase_choice' }, { type: 'add_ons', props: { products: { from: 'cross_sells', limit: 2 } } }, { type: 'add_to_cart' }, { type: 'delivery_estimate' },
+      { type: 'purchase_choice' }, { type: 'add_ons', props: { products: { from: 'cross_sells', limit: 2 } } }, { type: 'quantity_box' }, { type: 'add_to_cart' }, { type: 'delivery_estimate' },
       { type: 'gift_promises', props: { points: [] } }, { type: 'upgrade_picks', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'product_description' },
       { type: 'gift_set_items' }, { type: 'whats_inside', props: { leave_out: 'Care, Care instructions, Vase life' } },
       { type: 'care_notes', props: { names: 'Care, Care instructions, Vase life', href: '/pages/care' } },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'tag_badges', props: { badges: 'badges' } },
+      { block: 'gift_options', props: { date_option: 'date_option', date_days: 'date_days' } },
+      { block: 'add_ons', props: { products: 'addons' } },
+      { block: 'gift_promises', props: { points: 'points' } },
+      { block: 'upgrade_picks', props: { products: 'pairs' } },
+      { block: 'whats_inside', props: { leave_out: 'care_names' } },
+      { block: 'care_notes', props: { names: 'care_names', href: 'care_href' } },
+      { add: 'collapsible_row', items: 'details', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, after: 'care_notes' },
+    ],
   },
 } as const;
 
@@ -80,14 +93,13 @@ export const styles = `
 & .fl-thumb > img { width: 100%; height: 100%; object-fit: cover; }
 & .fl-thumb[aria-current="true"] { box-shadow: 0 0 0 2px var(--uk-color-ink); }
 & [data-block-type="product_title"] .uk-heading { margin: 0 !important; font-size: var(--uk-heading-xl); }
-& .uk-product-info > div:not([data-block]) + [data-block-type="tag_badges"], & [data-block-type="tag_badges"] + div:not([data-block]) { margin-top: calc(-1 * var(--uk-space-5)); }
 & .fl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--uk-space-3); padding: 0; list-style: none; }
 & .fl-badge { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: var(--uk-radius-pill); font-size: 12px; font-weight: 700; line-height: 1.1; letter-spacing: .02em; }
 & .fl-badge--leaf { background: var(--uk-color-success); color: var(--uk-color-bg); }
 & .fl-badge--buttercup { background: color-mix(in srgb, var(--uk-color-highlight) 40%, var(--uk-color-bg)); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uk-color-highlight) 70%, var(--uk-color-bg)); }
 & .fl-badge--peony { background: var(--uk-color-accent); color: var(--uk-color-on-accent); }
 & .fl-badge--stem { background: var(--uk-color-heading); color: var(--uk-color-bg); }
-& [data-block-type="product_rating"] > p { gap: 8px !important; margin: 8px 0 0 !important; }
+& .uk-product-rating { gap: 8px; margin: 8px 0 0; }
 & [data-block-type="product_rating"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
 & [data-block-type="product_rating"] .uk-stars svg[fill="none"] { display: none; }
 & .uk-product-form { gap: var(--uk-space-5); }
@@ -157,7 +169,7 @@ export default function GiftProduct(p: Props) {
               </ul>
             ) : null}
           </div>
-          <ProductInfo product={item} primary={own} locale={site?.locale} pricesHidden={pricesHidden} blocks={p.blocks} style={{ paddingTop: 4 }} />
+          <ProductInfo product={item} primary={own} locale={site?.locale} pricesHidden={pricesHidden} blocks={p.blocks} heading={['tag_badges']} style={{ paddingTop: 4 }} />
         </div>
       </div>
     </section>

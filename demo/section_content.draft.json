@@ -74,7 +74,7 @@
           {"id": "gift_options", "type": "gift_options", "props": {"date_option": "Delivery date", "date_days": "7"}},
           {"id": "purchase_choice", "type": "purchase_choice", "props": {}},
           {"id": "add_ons", "type": "add_ons", "props": {"products": {"from": "cross_sells", "limit": 2}}},
-          {"id": "product_quantity", "type": "product_quantity", "props": {}, "hidden": true},
+          {"id": "quantity_box", "type": "quantity_box", "props": {}},
           {"id": "add_to_cart", "type": "add_to_cart", "props": {}},
           {"id": "delivery_estimate", "type": "delivery_estimate", "props": {}},
           {"id": "gift_promises", "type": "gift_promises", "props": {"points": [{"icon": "truck", "text": "Hand-delivered by our own team"}, {"icon": "gift", "text": "Free handwritten card"}, {"icon": "leaf", "text": "Wrapped in recycled paper, no plastic"}]}},

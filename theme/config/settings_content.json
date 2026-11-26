@@ -46,6 +46,10 @@
             { "value": "standard", "label": "Buy once" },
             { "value": "subscription", "label": "Subscribe" }
           ]
+        },
+        {
+          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": false,
+          "description": "Off, each Add to cart sends one gift. Turn it on when shoppers buy several, such as vases or plants."
         }
       ]
     },

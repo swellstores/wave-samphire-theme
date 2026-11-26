@@ -1,8 +1,9 @@
-import { Image, Price, sectionColours } from 'ui-kit';
-import type { CollectionData, ImageData, ProductList, Translate } from 'ui-kit';
+import { Image, Price, sectionColours, Stars } from 'ui-kit';
+import type { CollectionData, ImageData, ProductList, SiteInfo, Translate } from 'ui-kit';
 
 // A seasonal collection in the spotlight: one big photo (the section's, else the category's, else an original flower
-// in the store's colors), the merchant's words and a few of its products as small cards. With a category picked, its
+// in the store's colors), the merchant's words and a few of its products as small cards (a reviews app's stars under
+// the price, with the Star rating card setting on). With a category picked, its
 // name is the heading when the section has none, and the link goes to it.
 export const schema = {
   label: 'Collection spotlight',
@@ -38,6 +39,7 @@ export const styles = `
 & .fl-mini-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 & .fl-mini-name { font-family: var(--uk-font-heading); font-size: var(--uk-text-md); line-height: 1.25; color: var(--uk-color-heading); }
 & .fl-mini .uk-price { font-size: var(--uk-text-sm); }
+& .fl-mini-rating { display: flex; align-items: center; gap: 4px; font-size: var(--uk-text-xs); color: var(--uk-color-text-muted); font-variant-numeric: tabular-nums; }
 & .fl-mini:hover .fl-mini-name { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-mini:focus-visible { outline: none; }
 & .fl-mini:focus-visible .fl-mini-photo { outline: 2px solid var(--uk-color-ink); outline-offset: 3px; }
@@ -61,7 +63,7 @@ export const styles = `
 `;
 
 type Props = {
-  t: Translate;
+  t: Translate; site?: SiteInfo;
   eyebrow?: string; heading?: string; text?: string; collection?: CollectionData | null; products?: ProductList | null; image?: ImageData | null;
   link_label?: string; link_href?: string; image_side?: string; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
@@ -93,6 +95,7 @@ const TONES: Record<string, string> = {
 
 export default function CollectionSpotlight(p: Props) {
   const { t } = p;
+  const stars = p.site?.theme_settings?.card_rating !== false;
   const c = p.collection && typeof p.collection === 'object' ? p.collection : null;
   const items = (Array.isArray(p.products?.items) ? p.products!.items : []).filter((x) => x && typeof x.id === 'string').slice(0, 3);
   const heading = (p.heading ?? '').trim() || c?.name || '';
@@ -118,6 +121,13 @@ export default function CollectionSpotlight(p: Props) {
                       <span className="fl-mini-photo">{x.image ? <Image image={x.image} alt="" sizes="(max-width: 900px) calc(33.33vw - 27px), (max-width: 1200px) calc(15.67vw - 27px), 161px" /> : null}</span>
                       <span className="fl-mini-name">{x.name}</span>
                       <Price price={x.price} compare={x.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} />
+                      {stars && x.rating && x.rating.count > 0 ? (
+                        <span className="fl-mini-rating">
+                          <Stars average={x.rating.average} size={12} />
+                          <span aria-hidden="true">{`(${x.rating.count})`}</span>
+                          <span className="uk-visually-hidden">{t('product.rated', { average: x.rating.average, count: x.rating.count })}</span>
+                        </span>
+                      ) : null}
                     </a>
                   </li>
                 ))}

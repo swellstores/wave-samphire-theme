@@ -1,24 +1,40 @@
 {
-  "id": "samphire",
-  "name": "Samphire",
-  "type": "theme",
-  "version": "1.0.6",
-  "description": "A fresh, joyful theme for florists and gift shops",
-  "support_email": "support@swell.is",
-  "documentation_url": "https://developers.swell.is/app-guides/wave",
-  "preview_src": "assets/preview.png",
-  "preview_mobile_src": "assets/preview-mobile.png",
-  "theme": {
-    "storefront": {
-      "app": "wave"
-    },
-    "listing": {
-      "industries": ["flowers_gifts"],
-      "styles": ["playful", "refined"],
-      "features": ["delivery_date", "gift_message", "subscriptions", "pickup", "locations", "quick_add", "filters"],
-      "catalog_sizes": ["few", "some"],
-      "best_for": "Florists, plant shops and gift shops that deliver locally",
-      "demo_url": "https://honeywort-demo--oqusn2ys--preview.swell.store/__demo"
-    }
-  }
+	"id": "samphire",
+	"name": "Samphire",
+	"type": "theme",
+	"version": "1.0.7",
+	"description": "A fresh, joyful theme for florists and gift shops",
+	"support_email": "support@swell.is",
+	"documentation_url": "https://developers.swell.is/app-guides/wave",
+	"preview_src": "assets/preview.png",
+	"preview_mobile_src": "assets/preview-mobile.png",
+	"theme": {
+		"storefront": {
+			"app": "wave"
+		},
+		"listing": {
+			"industries": [
+				"flowers_gifts"
+			],
+			"styles": [
+				"playful",
+				"refined"
+			],
+			"features": [
+				"delivery_date",
+				"gift_message",
+				"subscriptions",
+				"pickup",
+				"locations",
+				"quick_add",
+				"filters"
+			],
+			"catalog_sizes": [
+				"few",
+				"some"
+			],
+			"best_for": "Florists, plant shops and gift shops that deliver locally",
+			"demo_url": "https://honeywort-demo--oqusn2ys--preview.swell.store/__demo"
+		}
+	}
 }

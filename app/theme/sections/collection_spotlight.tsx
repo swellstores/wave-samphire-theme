@@ -1,4 +1,4 @@
-import { Image, Price, sectionColours, Stars } from 'ui-kit';
+import { CardRating, Image, Price, sectionColours } from 'ui-kit';
 import type { CollectionData, ImageData, ProductList, SiteInfo, Translate } from 'ui-kit';
 
 // A seasonal collection in the spotlight: one big photo (the section's, else the category's, else an original flower
@@ -39,7 +39,8 @@ export const styles = `
 & .fl-mini-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 & .fl-mini-name { font-family: var(--uk-font-heading); font-size: var(--uk-text-md); line-height: 1.25; color: var(--uk-color-heading); }
 & .fl-mini .uk-price { font-size: var(--uk-text-sm); }
-& .fl-mini-rating { display: flex; align-items: center; gap: 4px; font-size: var(--uk-text-xs); color: var(--uk-color-text-muted); font-variant-numeric: tabular-nums; }
+& .fl-mini .uk-card-rating { gap: 4px; margin: 0; line-height: inherit; font-variant-numeric: tabular-nums; }
+& .fl-mini .uk-card-rating .uk-stars svg { width: 12px; height: 12px; }
 & .fl-mini:hover .fl-mini-name { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-mini:focus-visible { outline: none; }
 & .fl-mini:focus-visible .fl-mini-photo { outline: 2px solid var(--uk-color-ink); outline-offset: 3px; }
@@ -121,13 +122,7 @@ export default function CollectionSpotlight(p: Props) {
                       <span className="fl-mini-photo">{x.image ? <Image image={x.image} alt="" sizes="(max-width: 900px) calc(33.33vw - 27px), (max-width: 1200px) calc(15.67vw - 27px), 161px" /> : null}</span>
                       <span className="fl-mini-name">{x.name}</span>
                       <Price price={x.price} compare={x.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} />
-                      {stars && x.rating && x.rating.count > 0 ? (
-                        <span className="fl-mini-rating">
-                          <Stars average={x.rating.average} size={12} />
-                          <span aria-hidden="true">{`(${x.rating.count})`}</span>
-                          <span className="uk-visually-hidden">{t('product.rated', { average: x.rating.average, count: x.rating.count })}</span>
-                        </span>
-                      ) : null}
+                      {stars ? <CardRating rating={x.rating} label={(average, count) => t('product.rated', { average, count })} /> : null}
                     </a>
                   </li>
                 ))}

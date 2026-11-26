@@ -2,7 +2,7 @@ import type { ProductList, SiteInfo, Translate } from 'ui-kit';
 import { pricesHiddenFor, SellList } from 'ui-kit';
 
 // A product section's block: "Make it extra special", products that go with the gift (its up-sells by default), each
-// with one-click add.
+// with one-click add and a reviews app's stars (with the Star rating theme setting on).
 export const schema = {
   label: 'Make it extra special',
   icon: 'grid',
@@ -19,7 +19,7 @@ export default function UpgradePicks({ t, site, products }: Props) {
   return (
     <div>
       {t('gifting.upgrade') ? <h2 className="fl-sub">{t('gifting.upgrade')}</h2> : null}
-      <SellList list={products} pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
+      <SellList list={products} pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), rating: site?.theme_settings?.card_rating !== false ? (average, count) => t('product.rated', { average, count }) : undefined }} />
     </div>
   );
 }

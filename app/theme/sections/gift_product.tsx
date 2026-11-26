@@ -92,7 +92,7 @@ export const styles = `
 & .fl-thumb { position: relative; display: block; overflow: hidden; aspect-ratio: 1; border-radius: var(--uk-radius-sm); background: var(--uk-color-tile); box-shadow: inset 0 0 0 1px var(--uk-color-line); }
 & .fl-thumb > img { width: 100%; height: 100%; object-fit: cover; }
 & .fl-thumb[aria-current="true"] { box-shadow: 0 0 0 2px var(--uk-color-ink); }
-& [data-block-type="product_title"] .uk-heading { margin: 0 !important; font-size: var(--uk-heading-xl); }
+& [data-block-type="product_title"] .uk-heading { margin: 0; font-size: var(--uk-heading-xl); }
 & .fl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--uk-space-3); padding: 0; list-style: none; }
 & .fl-badge { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: var(--uk-radius-pill); font-size: 12px; font-weight: 700; line-height: 1.1; letter-spacing: .02em; }
 & .fl-badge--leaf { background: var(--uk-color-success); color: var(--uk-color-bg); }

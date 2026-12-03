@@ -96,6 +96,7 @@ export const styles = `
   & .fl-photo .fl-alt { transition: opacity .4s ease; }
   & .fl-name a { transition: color .2s ease; }
 }
+@media (hover:none){& .fl-photo .fl-alt{display:none}}
 `;
 
 type Badge = { tag?: string; label?: string; tone?: string };

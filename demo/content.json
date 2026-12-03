@@ -2930,7 +2930,7 @@
       ],
       "sections": {
         "gift": {
-          "blocks": [
+          "_blocks": [
             {
               "id": "product_breadcrumbs",
               "type": "product_breadcrumbs",

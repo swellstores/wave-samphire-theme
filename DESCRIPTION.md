@@ -17,3 +17,5 @@ Samphire is a fresh, joyful theme for florists, plant shops and gift shops that 
 **Light and accessible.** Samphire adds no JavaScript of its own: date pills, tabs, filters and quick add work as plain forms and links. Images load lazily with their sizes set, motion stops for shoppers who ask for reduced motion, and the shipped colors meet WCAG AA contrast.
 
 **Good to know.** Delivery days appear only on products with a "Delivery date" text option, and card messages need a "Card message" text option. Swell doesn't check the chosen date, there are no time slots or postcode checks, and the countdown is set when the page is served rather than ticking live. Confirm the starting rules (2 PM cutoff, closed Sundays) at setup. Pickup is a shipping service in Swell chosen at checkout, and shop hours are typed into the theme. There is no quick view, photo zoom, wishlist or recently viewed.
+
+**Free and open source.** Samphire costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-samphire-theme) under the MIT license.

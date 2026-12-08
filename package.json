@@ -1,0 +1,9 @@
+{
+  "name": "wave-samphire-theme",
+  "private": true,
+  "description": "Samphire, a free theme for Swell storefronts: fresh and joyful, for florists and gift shops.",
+  "license": "MIT",
+  "devDependencies": {
+    "@swell/wave-theme-core": "1.3.0"
+  }
+}

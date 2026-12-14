@@ -12,8 +12,8 @@ export const schema = {
     {
       id: 'bands', type: 'list', label: 'Price bands', max: 5,
       item: [
-        { id: 'min', type: 'text', label: 'From (empty: no bottom)' },
-        { id: 'max', type: 'text', label: 'Up to (empty: no top)' },
+        { id: 'min', type: 'text', label: 'From', help: 'Leave empty for no lower limit.' },
+        { id: 'max', type: 'text', label: 'Up to', help: 'Leave empty for no upper limit.' },
       ],
       default: [{ min: '', max: '50' }, { min: '50', max: '100' }, { min: '100', max: '' }],
     },

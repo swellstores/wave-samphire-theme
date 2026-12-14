@@ -12,10 +12,10 @@ import type { SiteInfo, Translate } from 'ui-kit';
 export const schema = {
   label: 'Delivery cutoff bar',
   fields: [
-    { id: 'message', type: 'text', label: 'Your own line after it (e.g. a delivery fee)' },
+    { id: 'message', type: 'text', label: 'Your own line after it', help: 'For example, a delivery fee.' },
     { id: 'link_label', type: 'text', label: 'Link label', default: 'Delivery & pickup' },
     { id: 'link_href', type: 'url', label: 'Link', default: '/pages/delivery' },
-    { id: 'show_announcement', type: 'select', label: 'Store-wide announcement (theme settings)', options: ['show', 'hide'], default: 'show' },
+    { id: 'show_announcement', type: 'select', label: 'Store-wide announcement', help: 'Set in the theme settings.', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Color', options: ['peony', 'stem', 'blush', 'leaf'], default: 'peony' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

@@ -12,8 +12,8 @@ export const schema = {
   label: 'Options and delivery day',
   icon: 'calendar',
   fields: [
-    { id: 'date_option', type: 'text', label: 'Product option holding the delivery date (a text option)', default: 'Delivery date' },
-    { id: 'date_days', type: 'select', label: 'Delivery days offered (7: pills; more: a list)', options: ['7', '14', '30'], default: '7' },
+    { id: 'date_option', type: 'text', label: 'Product option holding the delivery date', help: 'Use a text option.', default: 'Delivery date' },
+    { id: 'date_days', type: 'select', label: 'Delivery days offered', help: 'With 7 days they show as pills. With more, they show as a list.', options: ['7', '14', '30'], default: '7' },
   ],
 } as const;
 

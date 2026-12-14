@@ -7,7 +7,7 @@ export const schema = {
   label: 'Care notes',
   icon: 'list',
   fields: [
-    { id: 'names', type: 'text', label: 'Attributes shown as care notes (names, separated by commas)', default: 'Care, Care instructions, Vase life' },
+    { id: 'names', type: 'text', label: 'Attributes shown as care notes', help: 'Separate names with commas.', default: 'Care, Care instructions, Vase life' },
     { id: 'href', type: 'url', label: 'Care guide link', default: '/pages/care' },
   ],
 } as const;

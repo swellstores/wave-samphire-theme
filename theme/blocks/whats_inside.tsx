@@ -7,7 +7,7 @@ export const schema = {
   label: 'What\'s inside',
   icon: 'list',
   fields: [
-    { id: 'leave_out', type: 'text', label: 'Attributes left out (the care notes\' names, separated by commas)', default: 'Care, Care instructions, Vase life' },
+    { id: 'leave_out', type: 'text', label: 'Attributes left out', help: 'Use the names of the care notes, separated by commas.', default: 'Care, Care instructions, Vase life' },
   ],
 } as const;
 

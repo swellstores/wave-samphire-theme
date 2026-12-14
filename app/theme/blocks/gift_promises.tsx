@@ -7,7 +7,7 @@ export const schema = {
   icon: 'list',
   fields: [
     {
-      id: 'points', type: 'list', label: 'Promises (only what you offer)', max: 4,
+      id: 'points', type: 'list', label: 'Promises', help: 'List only what you offer.', max: 4,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['truck', 'gift', 'leaf', 'heart', 'clock', 'check'], default: 'check' },
         { id: 'text', type: 'text', label: 'Text' },

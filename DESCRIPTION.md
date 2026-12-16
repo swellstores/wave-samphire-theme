@@ -10,7 +10,7 @@ Samphire is a fresh, joyful theme for florists, plant shops and gift shops that 
 
 **Subscriptions and care.** Flower subscriptions appear as plan cards with Swell's price, frequency, saving and number of deliveries. A care guide gives numbered steps, and each product's care attributes show in the buy box.
 
-**Pages for how florists work.** Ready layouts for delivery and pickup with shop cards (address, hours, phone, directions), care, subscriptions, contact, and weddings and events.
+**Pages for how florists work.** Ready templates for delivery and pickup with shop cards (address, hours, phone, directions), care, subscriptions, contact, and weddings and events.
 
 **Make it yours in Wave.** Most sections have their own layout and colors, and the delivery rules live in one place in the theme settings. Edit any page in the Wave editor, or ask its AI agent for a new section or new colors and fonts. Until you add photos, blooms drawn in your colors fill the frames.
 

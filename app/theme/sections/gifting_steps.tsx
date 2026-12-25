@@ -33,13 +33,14 @@ export const schema = {
 } as const;
 
 export const styles = `
-& .fl-how { display: grid; gap: var(--uk-space-7); justify-items: center; text-align: center; }
+& :is(h1, h2, h3, p) { overflow-wrap: anywhere; }
+& .fl-how { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--uk-space-7); justify-items: center; text-align: center; }
 & .fl-how-head { display: grid; gap: var(--uk-space-3); justify-items: center; max-width: 640px; }
 & .fl-how-head .uk-heading { margin: 0; }
 & .fl-how-intro { margin: 0; color: var(--uk-color-text-muted); font-size: var(--uk-text-lg); }
 & .fl-how-list { position: relative; display: grid; grid-template-columns: repeat(var(--fl-n, 3), minmax(0, 1fr)); gap: var(--uk-space-6); width: 100%; margin: 0; padding: 0; list-style: none; counter-reset: step; }
 & .fl-how-list::before { content: ""; position: absolute; top: 36px; inset-inline: calc(50% / var(--fl-n, 3)); border-top: 2px dotted var(--uk-color-line-strong); }
-& .fl-how-step { position: relative; display: grid; gap: 10px; align-content: start; justify-items: center; counter-increment: step; }
+& .fl-how-step { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-content: start; justify-items: center; counter-increment: step; }
 & .fl-how-bloom { position: relative; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: var(--uk-color-accent-soft); color: var(--uk-color-accent-text, var(--uk-color-accent)); box-shadow: 0 0 0 8px var(--fl-ring, var(--uk-color-bg)); }
 & .fl-how-bloom::after { content: counter(step); position: absolute; top: -4px; inset-inline-end: -4px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--uk-color-accent); color: var(--uk-color-on-accent); font-size: 13px; font-weight: 700; }
 & .fl-how-title { margin: 8px 0 0; font-family: var(--uk-font-heading); font-weight: var(--uk-font-heading-weight, 500); font-size: var(--uk-heading-sm); line-height: 1.2; color: var(--uk-color-heading); }

@@ -95,7 +95,7 @@ export const styles = `
 & [data-block-type="product_title"] .uk-heading { margin: 0; font-size: var(--uk-heading-xl); }
 & .fl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--uk-space-3); padding: 0; list-style: none; }
 & .fl-badge { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: var(--uk-radius-pill); font-size: 12px; font-weight: 700; line-height: 1.1; letter-spacing: .02em; }
-& .fl-badge--leaf { background: var(--uk-color-success); color: var(--uk-color-bg); }
+& .fl-badge--leaf { background: var(--uk-color-success); color: var(--fl-on-badge); }
 & .fl-badge--buttercup { background: color-mix(in srgb, var(--uk-color-highlight) 40%, var(--uk-color-bg)); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uk-color-highlight) 70%, var(--uk-color-bg)); }
 & .fl-badge--peony { background: var(--uk-color-accent); color: var(--uk-color-on-accent); }
 & .fl-badge--stem { background: var(--uk-color-heading); color: var(--uk-color-bg); }
@@ -144,13 +144,13 @@ type Props = {
 export default function GiftProduct(p: Props) {
   const { t, site } = p;
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the merchant's text blocks alone
+  if (!item) return <section className="uk-if-blocks"><div className="uk-container uk-container--wide"><div className="uk-product-info">{p.blocks}</div></div></section>; // no product: the merchant’s text blocks alone
   const own = site?.page.kind === 'product' && item.url === site.page.path;
   const main = item.selected?.image ?? item.image;
   const photos = Array.isArray(item.images) ? item.images : [];
   const pricesHidden = pricesHiddenFor(site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: site?.theme_settings?.apply_page });
   return (
-    <section style={{ padding: 'var(--uk-space-6) 0 var(--uk-section-sm)', ...sectionColours(p) }}>
+    <section style={{ padding: 'var(--uk-space-6) 0 var(--uk-section-sm)', '--fl-on-badge': '#ffffff', ...sectionColours(p) }}>
       <div className="uk-container uk-container--wide">
         <div className="fl-pp">
           <div className="fl-gallery">

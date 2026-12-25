@@ -34,7 +34,7 @@ export const styles = `
 @media (max-width: 640px) {
   & .fl-bar-row { flex-direction: column; padding: 8px 0; }
   & .fl-bar-item + .fl-bar-item::before { display: none; }
-  & .fl-bar-extra { opacity: .9; }
+  & .fl-bar-extra { flex-wrap: wrap; justify-content: center; row-gap: 0; opacity: .9; }
 }
 `;
 

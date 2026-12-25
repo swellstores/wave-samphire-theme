@@ -106,7 +106,7 @@ export default function SubscriptionPlans(p: Props) {
                 <li key={plan.id} className={best && plan.savings === best ? 'fl-plan fl-plan--best' : 'fl-plan'}>
                   {plan.savings ? <span className="fl-plan-save">{t('product.save', { percent: plan.savings })}</span> : null}
                   <h3 className="fl-plan-name">{plan.name}</h3>
-                  <p className="fl-plan-every">{every(plan, t)}</p>
+                  {every(plan, t).trim().toLowerCase() === plan.name.trim().toLowerCase() ? null : <p className="fl-plan-every">{every(plan, t)}</p>}
                   <p className="fl-plan-price">{priced(t('plans.per_delivery', { price: SLOT }), plan.price.formatted)}</p>
                   {typeof plan.limit === 'number' ? <p className="fl-plan-note">{t('plans.deliveries', { count: plan.limit })}</p> : null}
                   {plan.description ? <p className="fl-plan-note">{plan.description}</p> : null}

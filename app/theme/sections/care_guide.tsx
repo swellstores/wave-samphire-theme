@@ -35,14 +35,15 @@ export const schema = {
 } as const;
 
 export const styles = `
+& :is(h1, h2, h3, p) { overflow-wrap: anywhere; }
 & .fl-care { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 2fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
 & .fl-care--list { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
-& .fl-care-head { display: grid; gap: var(--uk-space-4); justify-items: start; }
+& .fl-care-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--uk-space-4); justify-items: start; }
 & .fl-care-head .uk-heading { margin: 0; }
 & .fl-care-intro { margin: 0; color: var(--uk-color-text-muted); font-size: var(--uk-text-lg); line-height: 1.55; }
 & .fl-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--uk-space-4); margin: 0; padding: 0; list-style: none; counter-reset: step; }
 & .fl-care--list .fl-steps { grid-template-columns: minmax(0, 1fr); }
-& .fl-step { position: relative; display: grid; gap: 10px; align-content: start; padding: var(--uk-space-5); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); counter-increment: step; }
+& .fl-step { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-content: start; padding: var(--uk-space-5); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); counter-increment: step; }
 & .fl-care--list .fl-step { grid-template-columns: auto minmax(0, 1fr); column-gap: var(--uk-space-4); }
 & .fl-step-icon { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--uk-color-accent-soft); color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-care--list .fl-step-icon { grid-row: span 2; }

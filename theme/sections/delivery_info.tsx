@@ -39,11 +39,12 @@ export const schema = {
 } as const;
 
 export const styles = `
+& :is(h1, h2, h3, p) { overflow-wrap: anywhere; }
 & .fl-di-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: var(--uk-space-6); }
 & .fl-di-head .uk-heading { margin: 0; }
 & .fl-di-intro { margin: var(--uk-space-3) 0 0; max-width: 40em; color: var(--uk-color-text-muted); font-size: var(--uk-text-lg); }
 & .fl-di-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--uk-space-4); margin: 0; padding: 0; list-style: none; }
-& .fl-di-card { display: grid; gap: var(--uk-space-3); align-content: start; padding: var(--uk-space-6); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 1px var(--uk-color-line); }
+& .fl-di-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--uk-space-3); align-content: start; padding: var(--uk-space-6); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 1px var(--uk-color-line); }
 & .fl-di-icon { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--uk-color-accent-soft); color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-di-icon--leaf { background: color-mix(in srgb, var(--uk-color-success) 18%, var(--uk-color-bg)); color: var(--uk-color-success); }
 & .fl-di-title { margin: 4px 0 0; font-family: var(--uk-font-heading); font-weight: var(--uk-font-heading-weight, 500); font-size: var(--uk-heading-sm); line-height: 1.2; color: var(--uk-color-heading); }

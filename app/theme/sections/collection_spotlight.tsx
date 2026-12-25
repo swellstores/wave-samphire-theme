@@ -25,12 +25,13 @@ export const schema = {
 } as const;
 
 export const styles = `
+& :is(h1, h2, h3, p) { overflow-wrap: anywhere; }
 & .fl-spot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 & .fl-spot--right .fl-spot-photo { order: 2; }
 & .fl-spot-photo { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: var(--uk-radius-lg); border-start-end-radius: 999px; background: var(--uk-color-tile); }
 & .fl-spot--right .fl-spot-photo { border-radius: var(--uk-radius-lg); border-start-start-radius: 999px; }
 & .fl-spot-photo > img, & .fl-spot-photo > svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-& .fl-spot-words { display: grid; gap: var(--uk-space-4); justify-items: start; }
+& .fl-spot-words { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--uk-space-4); justify-items: start; }
 & .fl-spot-words .uk-heading { margin: 0; }
 & .fl-spot-text { margin: 0; max-width: 34em; font-size: var(--uk-text-lg); line-height: 1.55; color: var(--uk-color-text-muted); }
 & .fl-minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--uk-space-4); width: 100%; margin: var(--uk-space-4) 0 0; padding: 0; list-style: none; }

@@ -14,7 +14,7 @@ export const schema = {
     { id: 'heading', type: 'text', label: 'Heading', default: 'Shop by occasion' },
     { id: 'link_label', type: 'text', label: 'Link label', default: 'All occasions' },
     { id: 'link_href', type: 'url', label: 'Link', default: '/categories' },
-    { id: 'tab_one', type: 'text', label: 'First tab', help: 'Shown when there is a second list.', default: 'By occasion' },
+    { id: 'tab_one', type: 'text', label: 'First tab', help: 'Shown when there is a second list and both tabs have a name.', default: 'By occasion' },
     { id: 'collections', type: 'collection_list', label: 'Categories', max: 24, default: { from: 'top', limit: 6 } },
     { id: 'tab_two', type: 'text', label: 'Second tab', default: 'By recipient' },
     { id: 'collections_two', type: 'collection_list', label: 'Second list', help: 'Leave empty for no tabs.', max: 24 },
@@ -153,7 +153,9 @@ export default function OccasionTiles(p: Props) {
   const own = p.page_list === 'yes' && site?.page.kind === 'categories';
   if (!one.length && !two.length && !(own && t('collection.no_categories'))) return null;
   const shape = SHAPES.includes(p.shape ?? '') ? (p.shape as string) : 'arch';
-  const tabs = one.length > 0 && two.length > 0 && !own;
+  // two lists with a label each are two tabs; without both labels they are one row of tiles
+  const tabs = one.length > 0 && two.length > 0 && !own && !!p.tab_one?.trim() && !!p.tab_two?.trim();
+  const first = tabs || own || !one.length ? one : [...one, ...two.filter((c) => !one.some((x) => x.id === c.id))];
   const level = p.heading && !own ? 3 : 2;
   const cols = Math.min(Math.max(Number(p.columns) || 6, 3), 6);
   return (
@@ -179,7 +181,7 @@ export default function OccasionTiles(p: Props) {
               <label className="fl-tab" htmlFor={`${id}-two`}>{p.tab_two}</label>
             </fieldset>
           ) : null}
-          {one.length ? <Tiles list={one} shape={shape} page={own} level={level} panel="fl-panel--one" cols={cols} /> : null}
+          {one.length ? <Tiles list={first} shape={shape} page={own} level={level} panel="fl-panel--one" cols={cols} /> : null}
           {tabs ? <Tiles list={two} shape={shape} page={false} level={level} panel="fl-panel--two" cols={cols} /> : two.length && !one.length ? <Tiles list={two} shape={shape} page={own} level={level} panel="" cols={cols} /> : null}
           {own && !one.length && !two.length ? <p style={{ margin: 0, color: 'var(--uk-color-text-muted)' }}>{t('collection.no_categories')}</p> : null}
         </div>

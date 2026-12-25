@@ -62,11 +62,11 @@ export const styles = `
 & .fl-empty-photo { position: absolute; inset: 0; display: grid; place-items: center; color: var(--uk-color-text-subtle); }
 & .fl-badges { position: absolute; top: 12px; inset-inline-start: 12px; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 24px); }
 & .fl-badge { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: var(--uk-radius-pill); font-size: 12px; font-weight: 700; line-height: 1.1; letter-spacing: .02em; }
-& .fl-badge--leaf { background: var(--uk-color-success); color: var(--uk-color-bg); }
+& .fl-badge--leaf { background: var(--uk-color-success); color: var(--fl-on-badge); }
 & .fl-badge--buttercup { background: color-mix(in srgb, var(--uk-color-highlight) 40%, var(--uk-color-bg)); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uk-color-highlight) 70%, var(--uk-color-bg)); }
 & .fl-badge--peony { background: var(--uk-color-accent); color: var(--uk-color-on-accent); }
 & .fl-badge--stem { background: var(--uk-color-heading); color: var(--uk-color-bg); }
-& .fl-badge--sale { background: var(--uk-color-sale); color: var(--uk-color-bg); }
+& .fl-badge--sale { background: var(--uk-color-sale); color: var(--fl-on-badge); }
 & .fl-badge--sold { background: var(--uk-color-surface); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px var(--uk-color-line-strong); }
 & .fl-name { margin: 4px 0 0; font-family: var(--uk-font-heading); font-weight: var(--uk-font-heading-weight, 500); font-size: clamp(17px, 1.35vw, 20px); line-height: 1.25; overflow-wrap: anywhere; }
 & .fl-name a { color: var(--uk-color-heading); text-decoration: none; }
@@ -80,15 +80,19 @@ export const styles = `
 & .fl-rating .uk-icon { color: var(--uk-color-highlight); }
 & .fl-buy { position: relative; z-index: 1; margin-top: 2px; }
 & .fl-buy .uk-button { min-height: 40px; padding: 0 18px; }
-& .fl-promo { position: relative; display: grid; align-content: end; gap: 10px; height: 100%; min-height: 320px; padding: var(--uk-space-5); overflow: hidden; border-radius: var(--uk-radius-image, var(--uk-radius-md)); background: var(--uk-color-accent-strong); color: var(--uk-color-on-accent); text-decoration: none; }
+& .fl-promo { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); align-content: end; gap: 10px; height: 100%; min-height: 320px; padding: var(--uk-space-5); overflow: hidden; border-radius: var(--uk-radius-image, var(--uk-radius-md)); background: var(--uk-color-accent-strong); color: var(--uk-color-on-accent); text-decoration: none; }
 & .fl-promo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-& .fl-promo-words { position: relative; display: grid; gap: 8px; }
+& .fl-promo-words { overflow-wrap: anywhere; position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
 & .fl-promo:has(> img) .fl-promo-words { padding: var(--uk-space-4); border-radius: var(--uk-radius-md); background: var(--uk-color-bg); color: var(--uk-color-ink); }
 & .fl-promo-title { margin: 0; font-family: var(--uk-font-heading); font-size: var(--uk-heading-sm); line-height: 1.15; }
 & .fl-promo-link { font-weight: 700; font-size: var(--uk-text-sm); text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 900px) {
   & .fl-grid { --fl-cols: 2 !important; gap: var(--uk-space-6) var(--uk-space-3); }
   & .fl-grid--row { grid-auto-columns: 44%; }
+}
+@media (max-width: 560px) {
+  & .fl-promo { padding: var(--uk-space-2); }
+  & .fl-promo:has(> img) .fl-promo-words { padding: var(--uk-space-3); }
 }
 @media (prefers-reduced-motion: no-preference) {
   & .fl-photo > img { transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
@@ -203,7 +207,7 @@ export default function ProductShowcase(p: Props) {
   const countText = main && p.show_count !== 'hide' ? (searching && query ? t('search.results', { count: list.total, query }) : t('collection.count', { count: list.total })) : '';
   const head = p.eyebrow || p.heading || p.link_label;
   return (
-    <section id={main ? anchor : undefined} style={{ padding: `${head || searching ? 'var(--uk-section-sm)' : 'var(--uk-space-6)'} 0 var(--uk-section-sm)`, background: p.tone === 'blush' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section id={main ? anchor : undefined} style={{ padding: `${head || searching ? 'var(--uk-section-sm)' : 'var(--uk-space-6)'} 0 var(--uk-section-sm)`, background: p.tone === 'blush' ? 'var(--uk-color-muted-bg)' : undefined, '--fl-on-badge': '#ffffff', ...sectionColours(p) }}>
       <div className="uk-container uk-container--wide">
         {searching ? (
           <div style={{ maxWidth: 720, marginBottom: 'var(--uk-space-6)' }}>

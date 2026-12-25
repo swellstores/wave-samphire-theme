@@ -39,9 +39,10 @@ export const schema = {
 } as const;
 
 export const styles = `
+& :is(h1, h2, h3, p, li) { overflow-wrap: anywhere; }
 & .fl-hero { position: relative; overflow: hidden; }
 & .fl-hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
-& .fl-hero-words { display: grid; gap: var(--uk-space-5); justify-items: start; max-width: 620px; }
+& .fl-hero-words { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--uk-space-5); justify-items: start; max-width: 620px; }
 & .fl-hero .uk-heading { margin: 0; font-size: var(--uk-heading-display); line-height: 1.02; }
 & .fl-hero .uk-heading em { font-style: italic; font-weight: 400; color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-hero-text { margin: 0; max-width: 34em; font-size: var(--uk-text-lg); line-height: 1.55; color: var(--uk-color-text-muted); }
@@ -185,7 +186,7 @@ export default function SeasonalHero(p: Props) {
   const tone = TONES[toneKey] ?? TONES.blush;
   if (full) {
     return (
-      <section className="fl-hero" style={{ background: tone.background, ...sectionColours(p) }}>
+      <section className="fl-hero" style={{ padding: 0, background: tone.background, ...sectionColours(p) }}>
         <div className="fl-full">
           <div className="fl-full-photo">{art}</div>
           <div className="uk-container uk-container--wide">

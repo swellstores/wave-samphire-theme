@@ -90,7 +90,7 @@
     "theme/sections/product_carousel.tsx": "cb3b1a473373fe064cd0254ffa9a3179c1ce902efd9b9e61c1834c76729f3ce8",
     "theme/sections/product_details.tsx": "f2ae827175474afeb4b6d1a2da126b81c7423c76f78229bc00e1f5853d5ab064",
     "theme/sections/product_grid.tsx": "0f337afce74a5a389bb4631e29a02b3a510ed40b8de4c1eb4cd20dc9a6447855",
-    "theme/sections/product_showcase.tsx": "11d2b8153bda543571bd1e3524281b4eb19366f4bbfbe621101f4c00d9a1db87",
+    "theme/sections/product_showcase.tsx": "cbb9e10fddedb643431bca651f339c6ab18bbe697e4164b602964c1e6fd19fdc",
     "theme/sections/search_results.tsx": "afe4b0890451dba23d1baa96f07b7eef622db9fb868d7d69eb787db41b70eaa7",
     "theme/sections/search_suggest.tsx": "887526c97095a20f091eadfdf3e5daaff321f3c561fe458850a7b08034b35cfd",
     "theme/sections/seasonal_hero.tsx": "68057ff3b72df049438ad38cf2ee75ae77070ea4d43f47a4fb7a197b5ad8110b",

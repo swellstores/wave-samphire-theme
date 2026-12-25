@@ -1,6 +1,7 @@
 Whole category descriptions, clearer product photos, and returns from the order page.
 
 - **Product photos.** The ring around the chosen thumbnail is easy to see on every photo.
+- **Sale badges.** Their words are easy to read on a dark page too.
 - **Collection spotlight.** Long product names wrap inside their card.
 - **Header links.** On a tablet, the menu's links show under the logo when they fit there, instead of behind the menu button.
 - **Filters.** On a computer or tablet, the filters over the products use the whole width, so the list below starts higher.

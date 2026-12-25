@@ -66,7 +66,7 @@ export const styles = `
 & .fl-badge--buttercup { background: color-mix(in srgb, var(--uk-color-highlight) 40%, var(--uk-color-bg)); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uk-color-highlight) 70%, var(--uk-color-bg)); }
 & .fl-badge--peony { background: var(--uk-color-accent); color: var(--uk-color-on-accent); }
 & .fl-badge--stem { background: var(--uk-color-heading); color: var(--uk-color-bg); }
-& .fl-badge--sale { background: var(--uk-color-sale); color: var(--fl-on-badge); }
+& .fl-badge--sale { background: var(--uk-color-sale); color: var(--uk-color-on-sale, var(--fl-on-badge)); }
 & .fl-badge--sold { background: var(--uk-color-surface); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px var(--uk-color-line-strong); }
 & .fl-name { margin: 4px 0 0; font-family: var(--uk-font-heading); font-weight: var(--uk-font-heading-weight, 500); font-size: clamp(17px, 1.35vw, 20px); line-height: 1.25; overflow-wrap: anywhere; }
 & .fl-name a { color: var(--uk-color-heading); text-decoration: none; }

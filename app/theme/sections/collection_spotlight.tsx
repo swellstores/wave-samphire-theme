@@ -27,8 +27,8 @@ export const schema = {
 export const styles = `
 & .fl-spot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 & .fl-spot--right .fl-spot-photo { order: 2; }
-& .fl-spot-photo { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: var(--uk-radius-lg) 999px var(--uk-radius-lg) var(--uk-radius-lg); background: var(--uk-color-tile); }
-& .fl-spot--right .fl-spot-photo { border-radius: 999px var(--uk-radius-lg) var(--uk-radius-lg) var(--uk-radius-lg); }
+& .fl-spot-photo { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: var(--uk-radius-lg); border-start-end-radius: 999px; background: var(--uk-color-tile); }
+& .fl-spot--right .fl-spot-photo { border-radius: var(--uk-radius-lg); border-start-start-radius: 999px; }
 & .fl-spot-photo > img, & .fl-spot-photo > svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 & .fl-spot-words { display: grid; gap: var(--uk-space-4); justify-items: start; }
 & .fl-spot-words .uk-heading { margin: 0; }
@@ -37,7 +37,7 @@ export const styles = `
 & .fl-mini { display: grid; gap: 8px; color: inherit; text-decoration: none; }
 & .fl-mini-photo { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: var(--uk-radius-md); background: var(--uk-color-tile); }
 & .fl-mini-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-& .fl-mini-name { font-family: var(--uk-font-heading); font-size: var(--uk-text-md); line-height: 1.25; color: var(--uk-color-heading); }
+& .fl-mini-name { overflow-wrap: anywhere; font-family: var(--uk-font-heading); font-size: var(--uk-text-md); line-height: 1.25; color: var(--uk-color-heading); }
 & .fl-mini .uk-price { font-size: var(--uk-text-sm); }
 & .fl-mini .uk-card-rating { gap: 4px; margin: 0; line-height: inherit; font-variant-numeric: tabular-nums; }
 & .fl-mini .uk-card-rating .uk-stars svg { width: 12px; height: 12px; }
@@ -55,7 +55,7 @@ export const styles = `
   & .fl-spot { grid-template-columns: minmax(0, 1fr); }
   & .fl-spot--right .fl-spot-photo { order: 0; }
   & .fl-spot-photo { aspect-ratio: 1; max-height: 70vh; }
-  & .fl-minis { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 44%; overflow-x: auto; scrollbar-width: none; }
+  & .fl-minis { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 44%; position: relative; overflow-x: auto; scrollbar-width: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   & .fl-mini-photo > img { transition: transform .7s cubic-bezier(.2, .7, .2, 1); }

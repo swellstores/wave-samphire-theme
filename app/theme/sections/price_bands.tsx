@@ -26,7 +26,7 @@ export const schema = {
 
 export const styles = `
 & .fl-bands { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 16px; }
-& .fl-bands-title { margin: 0 8px 0 0; font-family: var(--uk-font-heading); font-weight: var(--uk-font-heading-weight, 500); font-size: var(--uk-heading-sm); color: var(--uk-color-heading); }
+& .fl-bands-title { margin: 0; margin-inline-end: 8px; font-family: var(--uk-font-heading); font-weight: var(--uk-font-heading-weight, 500); font-size: var(--uk-heading-sm); color: var(--uk-color-heading); }
 & .fl-bands ul { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
 & .fl-band { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: var(--uk-radius-pill); background: var(--uk-color-surface); box-shadow: inset 0 0 0 1px var(--uk-color-line-strong); color: var(--uk-color-ink); font-weight: 600; text-decoration: none; font-variant-numeric: tabular-nums; }
 & .fl-band:hover { background: var(--uk-color-accent); box-shadow: none; color: var(--uk-color-on-accent); }
@@ -53,9 +53,10 @@ const amountOf = (v: string | undefined) => {
 export default function PriceBands(p: Props) {
   const { t, site } = p;
   const currency = site?.currency || site?.store.currency || 'USD';
+  // right to left, a mark after "50 US$" keeps the sign on its side of the letters (as in the storefront's own prices)
   const money = (n: number) => {
     try {
-      return new Intl.NumberFormat(site?.locale || 'en-US', { style: 'currency', currency, maximumFractionDigits: 0 }).format(n);
+      return new Intl.NumberFormat(site?.locale || 'en-US', { style: 'currency', currency, maximumFractionDigits: 0 }).format(n).replace(/([\u200f\u0660-\u0669].*[A-Z]\p{Sc})$/u, '$1\u200e');
     } catch {
       return String(n);
     }

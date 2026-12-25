@@ -91,7 +91,7 @@ export const styles = `
 & .fl-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
 & .fl-thumb { position: relative; display: block; overflow: hidden; aspect-ratio: 1; border-radius: var(--uk-radius-sm); background: var(--uk-color-tile); box-shadow: inset 0 0 0 1px var(--uk-color-line); }
 & .fl-thumb > img { width: 100%; height: 100%; object-fit: cover; }
-& .fl-thumb[aria-current="true"] { box-shadow: 0 0 0 2px var(--uk-color-ink); }
+& .fl-thumb[aria-current="true"]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 2px var(--uk-color-ink), inset 0 0 0 4px var(--uk-color-bg); }
 & [data-block-type="product_title"] .uk-heading { margin: 0; font-size: var(--uk-heading-xl); }
 & .fl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--uk-space-3); padding: 0; list-style: none; }
 & .fl-badge { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: var(--uk-radius-pill); font-size: 12px; font-weight: 700; line-height: 1.1; letter-spacing: .02em; }

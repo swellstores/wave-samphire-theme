@@ -172,13 +172,13 @@ export default function DeliveryInfo(p: Props) {
                 <span className="fl-di-icon"><Icon name="pin" size={22} /></span>
                 <h3 className="fl-di-title">{s.name || p.shops_title}</h3>
                 {s.name && p.shops_title ? <p className="fl-di-lines" style={{ fontWeight: 600, color: 'var(--uk-color-ink)' }}>{p.shops_title}</p> : null}
-                {address.length ? <p className="fl-di-lines"><span className="fl-di-label">{t('contact.address')}</span>{address.map((l, j) => <span key={j}>{l}</span>)}</p> : null}
-                {hours.length ? <p className="fl-di-lines"><span className="fl-di-label">{t('contact.hours')}</span>{hours.map((l, j) => <span key={j}>{l}</span>)}</p> : null}
+                {address.length ? <p className="fl-di-lines"><span className="fl-di-label">{t('contact.address')}</span>{address.map((l, j) => <span key={j}><bdi>{l}</bdi></span>)}</p> : null}
+                {hours.length ? <p className="fl-di-lines"><span className="fl-di-label">{t('contact.hours')}</span>{hours.map((l, j) => <span key={j}><bdi>{l}</bdi></span>)}</p> : null}
                 {s.note ? <p className="fl-di-text">{s.note}</p> : null}
                 {map || to.tel ? (
                   <p className="fl-di-links" style={{ margin: 0 }}>
                     {map ? <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address.join(', '))}`} target="_blank" rel="noopener" aria-label={t('shops.directions_named', { name: s.name || address[0] }) || undefined}>{t('shops.directions')}</a> : null}
-                    {to.tel ? <a href={to.tel}><span className="uk-visually-hidden">{`${t('shops.phone')} `}</span>{s.phone}</a> : null}
+                    {to.tel ? <a href={to.tel}><span className="uk-visually-hidden">{`${t('shops.phone')} `}</span><bdi>{s.phone}</bdi></a> : null}
                   </p>
                 ) : null}
               </li>

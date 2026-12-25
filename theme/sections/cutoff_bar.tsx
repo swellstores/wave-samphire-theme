@@ -28,7 +28,7 @@ export const styles = `
 & .fl-bar a:hover { text-decoration-thickness: 2px; }
 & .fl-bar-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; column-gap: 18px; row-gap: 2px; padding: 9px 0; text-align: center; }
 & .fl-bar-item { display: inline-flex; align-items: center; gap: 8px; }
-& .fl-bar-item + .fl-bar-item::before { content: ""; width: 4px; height: 4px; margin-right: 10px; border-radius: 50%; background: currentColor; opacity: .55; }
+& .fl-bar-item + .fl-bar-item::before { content: ""; width: 4px; height: 4px; margin-inline-end: 10px; border-radius: 50%; background: currentColor; opacity: .55; }
 & .fl-bar-main { font-weight: 600; letter-spacing: .01em; }
 & .fl-bar-time { font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) {

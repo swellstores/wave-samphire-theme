@@ -50,14 +50,14 @@ export const styles = `
 & .fl-promises li { display: inline-flex; align-items: center; gap: 8px; }
 & .fl-promises .uk-icon { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
-& .fl-pills-label { margin-right: 4px; font-size: var(--uk-text-sm); color: var(--uk-color-text-muted); }
+& .fl-pills-label { margin-inline-end: 4px; font-size: var(--uk-text-sm); color: var(--uk-color-text-muted); }
 & .fl-pill { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: var(--uk-radius-pill); background: var(--uk-color-surface); box-shadow: inset 0 0 0 1px var(--uk-color-line-strong); color: var(--uk-color-ink); font-size: var(--uk-text-sm); font-weight: 500; text-decoration: none; }
 & .fl-pill:hover { box-shadow: inset 0 0 0 1.5px var(--uk-color-accent); color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .fl-frame { position: relative; aspect-ratio: 4 / 5; border-radius: 999px 999px var(--uk-radius-lg) var(--uk-radius-lg); overflow: hidden; background: var(--uk-color-tile); }
 & .fl-frame > img, & .fl-frame > svg { width: 100%; height: 100%; object-fit: cover; }
 & .fl-dot { position: absolute; z-index: 1; border-radius: 50%; pointer-events: none; }
-& .fl-dot--sun { width: 22%; aspect-ratio: 1; left: -6%; bottom: 12%; background: var(--uk-color-highlight); }
-& .fl-dot--ring { width: 30%; aspect-ratio: 1; right: -8%; top: 6%; box-shadow: inset 0 0 0 2px var(--uk-color-accent); }
+& .fl-dot--sun { width: 22%; aspect-ratio: 1; inset-inline-start: -6%; bottom: 12%; background: var(--uk-color-highlight); }
+& .fl-dot--ring { width: 30%; aspect-ratio: 1; inset-inline-end: -8%; top: 6%; box-shadow: inset 0 0 0 2px var(--uk-color-accent); }
 & .fl-full { position: relative; min-height: min(86vh, 760px); display: grid; align-items: end; }
 & .fl-full-photo { position: absolute; inset: 0; }
 & .fl-full-photo > img, & .fl-full-photo > svg { width: 100%; height: 100%; object-fit: cover; }

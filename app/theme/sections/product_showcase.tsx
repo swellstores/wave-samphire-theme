@@ -60,7 +60,7 @@ export const styles = `
 & .fl-photo .fl-alt { position: absolute; inset: 0; opacity: 0; }
 & .fl-card:hover .fl-alt, & .fl-card:focus-within .fl-alt { opacity: 1; }
 & .fl-empty-photo { position: absolute; inset: 0; display: grid; place-items: center; color: var(--uk-color-text-subtle); }
-& .fl-badges { position: absolute; top: 12px; left: 12px; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 24px); }
+& .fl-badges { position: absolute; top: 12px; inset-inline-start: 12px; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 24px); }
 & .fl-badge { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: var(--uk-radius-pill); font-size: 12px; font-weight: 700; line-height: 1.1; letter-spacing: .02em; }
 & .fl-badge--leaf { background: var(--uk-color-success); color: var(--uk-color-bg); }
 & .fl-badge--buttercup { background: color-mix(in srgb, var(--uk-color-highlight) 40%, var(--uk-color-bg)); color: var(--uk-color-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uk-color-highlight) 70%, var(--uk-color-bg)); }
@@ -246,9 +246,7 @@ export default function ProductShowcase(p: Props) {
                 {chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}
                 <Icon name="chevron" size={18} />
               </summary>
-              <div style={{ maxWidth: 640 }}>
-                <FilterForm list={list} labels={{ apply: t('common.apply'), min: t('filter.min'), max: t('filter.max'), count: t('filter.count_word'), remove: t('filter.remove') }} anchor={anchor} active={false} />
-              </div>
+              <FilterForm list={list} labels={{ apply: t('common.apply'), min: t('filter.min'), max: t('filter.max'), count: t('filter.count_word'), remove: t('filter.remove') }} anchor={anchor} active={false} />
             </details>
             <ActiveFilters list={list} labels={{ remove: t('filter.remove') }} anchor={anchor} />
           </>
